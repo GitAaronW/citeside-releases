@@ -1,31 +1,36 @@
 {
-  "version": "0.11.28",
-  "released": "2026-11-28",
-  "zip": "Citeside-v0.11.28.zip",
-  "notes": "🔒 原生窗口内闭环：拦截应用内本机链接与 OAuth 回调误弹外部浏览器，全程留在 Citeside 桌面窗口\n🖼️ 共享屏幕截图回看（#83 Phase 2）：主窗与小窗纪要新增有界共享屏幕缩略图条与 Lightbox 大图回看\n✨ 界面极简清理：移除底部常驻的「已更新，刷新」浮条，交互更清爽",
+  "version": "0.11.29",
+  "released": "2026-11-30",
+  "zip": "Citeside-v0.11.29.zip",
+  "notes": "🎯 事中情报卡精准度大升级（Stage 1 v2.1）：基于真实会议双模型蒸馏引入 noiseClass 前置自检与 0ms 确定性过滤，大幅砍掉共享屏幕旁白/寒暄/泛泛建议误报，闭卷命中率提升 +11.7%\n🧹 代码级语义去重与数字守护：同时间戳/同主题卡片自动合并去重，绝不吞并含不同数字的关键事实卡\n⚡ 极速云端门控底座就绪：新增可选 fail-open 云端门控适配层与一键双源回滚脚本",
   "notes_i18n": {
     "zh": [
-      "🔒 原生窗口内闭环：拦截应用内本机链接与 OAuth 回调误弹外部浏览器，全程留在 Citeside 桌面窗口",
-      "🖼️ 共享屏幕截图回看（#83 Phase 2）：主窗与小窗纪要新增有界共享屏幕缩略图条与 Lightbox 大图回看",
-      "✨ 界面极简清理：移除底部常驻的「已更新，刷新」浮条，交互更清爽"
+      "🎯 事中情报卡精准度大升级（Stage 1 v2.1）：基于真实会议双模型蒸馏引入 noiseClass 前置自检与 0ms 确定性过滤，大幅砍掉共享屏幕旁白/寒暄/泛泛建议误报，闭卷命中率提升 +11.7%",
+      "🧹 代码级语义去重与数字守护：同时间戳/同主题卡片自动合并去重，绝不吞并含不同数字的关键事实卡",
+      "⚡ 极速云端门控底座就绪：新增可选 fail-open 云端门控适配层与一键双源回滚脚本"
     ],
     "en": [
-      "🔒 Native window containment: internal app links and OAuth callbacks now stay cleanly inside Citeside instead of opening Chrome",
-      "🖼️ Shared-screen snapshot gallery (#83 Phase 2): bounded snapshot thumbnail strip & Lightbox viewer in both Main and Lite windows",
-      "✨ Cleaner workspace UI: removed the persistent bottom update-refresh bar"
+      "🎯 Smarter, quieter live intelligence cards (Stage 1 v2.1): real-meeting distilled noiseClass pre-tagging & 0ms deterministic filtering cut demo/small-talk noise in half while boosting closed-book hit rate by +11.7%",
+      "🧹 Number-guarded semantic card deduplication: merges duplicate cards cleanly without ever swallowing distinct numeric facts",
+      "⚡ Cloud Trigger Gate adapter ready: opt-in fail-open cloud gate architecture and one-command dual-feed rollback script"
     ],
     "ja": [
-      "🔒 ネイティブウィンドウ完結：アプリ内リンクや OAuth コールバックが外部ブラウザへ誤遷移する問題を修正",
-      "🖼️ 共有画面スナップショット表示（#83 Phase 2）：メイン・ミニ両ウィンドウの議事録にサムネイル一覧とライトボックスを追加",
-      "✨ UI スリム化：画面下部の常駐「更新済み・再読み込み」バーを削除"
+      "🎯 会議中インテリジェンスカードの精度大幅向上（Stage 1 v2.1）：実会議データ蒸留による noiseClass 事前判定と 0ms 決定的フィルタを導入し、ノイズ通知を半減・閉巻ヒット率 +11.7% 達成",
+      "🧹 数値保護付きセマンティック重複排除：異なる数値を含む重要事実を失わずに重複カードを自動統合",
+      "⚡ クラウドゲート基盤対応：フェイルオープン対応の高速トリガーゲート基盤とワンコマンドロールバックを追加"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "6e863ee7cfea718262a4ab6f501bf64a44a09b9163a64cdc117fd224b8a3167f",
-  "size": 34086540,
+  "sha256": "d2046a269fd5292868b6690445cca6dfdc6b39ac4666a7ac137b7b7aa270f989",
+  "size": 33980686,
   "source_sha": "7653dce",
-  "feed_prefix": "runtime-v2/"
+  "feed_prefix": "runtime-v2/",
+  "url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.29/Citeside-v0.11.29.zip",
+  "dmg": "Citeside-v0.11.29.dmg",
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.29/Citeside-v0.11.29.dmg",
+  "dmg_sha256": "b6ed64e3daed44c55ff924546504527669072c1b554585e220d5f222aaec9eb7",
+  "dmg_size": 141127311
 }
