@@ -1,30 +1,30 @@
 {
-  "version": "0.11.30",
-  "released": "2026-11-30",
-  "zip": "Citeside-v0.11.30.zip",
-  "notes": "🎯 事中情报卡 Stage 1 v2.2 再升级：新增反复述/反空话规则与同源盲点让位机制，闭卷命中率进一步提升至 76.7%（+15%）、误报降至 23.3%\n🛡️ 真实会议零噪音守护：当发言已触发可核查事中检索探针时，自动抑制低增量重复盲点卡，只留真正高价值干货\n⚡ 云端门控与自进化评测管线：内置零泄露 dev→test 自动调优闭环与 DPO 平衡数据集构建器",
+  "version": "0.11.31",
+  "released": "2026-12-01",
+  "zip": "Citeside-v0.11.31.zip",
+  "notes": "⚡ 事中情报卡 Stage-1 双跳韧性引擎：引入 Flash-Lite 固定版本对冲与 60s 熔断保护，配合 topicKey 90s 二次合并，出卡更稳更聚焦\n🏠 Granola 风格极简首页与精简顶栏：单列时间轴 + 动态底部避让；极简模式收紧为两行 ≤72px 顶栏并支持点踩立即静音\n📝 会议工作区转写与排版升级：优化实时转写分段切分与英文标题规范化，浏览与复盘更清晰",
   "notes_i18n": {
     "zh": [
-      "🎯 事中情报卡 Stage 1 v2.2 再升级：新增反复述/反空话规则与同源盲点让位机制，闭卷命中率进一步提升至 76.7%（+15%）、误报降至 23.3%",
-      "🛡️ 真实会议零噪音守护：当发言已触发可核查事中检索探针时，自动抑制低增量重复盲点卡，只留真正高价值干货",
-      "⚡ 云端门控与自进化评测管线：内置零泄露 dev→test 自动调优闭环与 DPO 平衡数据集构建器"
+      "⚡ 事中情报卡 Stage-1 双跳韧性引擎：引入 Flash-Lite 固定版本对冲与 60s 熔断保护，配合 topicKey 90s 二次合并，出卡更稳更聚焦",
+      "🏠 Granola 风格极简首页与精简顶栏：单列时间轴 + 动态底部避让；极简模式收紧为两行 ≤72px 顶栏并支持点踩立即静音",
+      "📝 会议工作区转写与排版升级：优化实时转写分段切分与英文标题规范化，浏览与复盘更清晰"
     ],
     "en": [
-      "🎯 Live intelligence cards Stage 1 v2.2: anti-restatement/anti-truism guardrails & same-sourceId probe deferral lift closed-book hit rate to 76.7% (+15%) and cut false positives to 23.3%",
-      "🛡️ Cleaner real-meeting signal: defers low-gain duplicate blind-spot cards when an actionable fact-check probe already covers the same turn",
-      "⚡ Cloud Trigger Gate & auto-eval pipeline: zero-leakage dev→test auto-optimizer and balanced DPO dataset builder"
+      "⚡ Resilient two-hop Stage-1 proactive card engine: pinned Flash-Lite hedging with 60s circuit breaker and 90s topicKey secondary merge for faster, cleaner live cards",
+      "🏠 Granola-style Home & compact Lite mode: single-column timeline with dynamic dock clearance, two-row <=72px Lite topbar, and immediate 👎 mute",
+      "📝 Meeting Workspace polish: improved live transcript turn splitting and English heading normalization"
     ],
     "ja": [
-      "🎯 会議中インテリジェンスカード Stage 1 v2.2：言い換え・一般論抑制と同一発話プローブ優先ロジックにより、閉巻ヒット率 76.7%（+15%）・誤報率 23.3% を達成",
-      "🛡️ 実会議ノイズ抑制の強化：検証可能なファクトチェックプローブが同一発話をカバーしている場合、低価値な重複ブラインドスポットカードを自動抑制",
-      "⚡ クラウドゲート・自動評価基盤：ゼロリーク dev→test 自動最適化ループおよびバランス型 DPO データセット生成に対応"
+      "⚡ Stage-1 リアルタイムカード二段エンジン強化：固定版 Flash-Lite ヘッジ・60秒サーキットブレーカーと 90秒 topicKey 二次マージにより、高速かつノイズの少ない通知を実現",
+      "🏠 Granola 風ホーム＆スリム化したライトモード：単一カラムタイムラインと動的ドック余白調整、2行 ≤72px トップバーおよび 👎 即時ミュートに対応",
+      "📝 会議ワークスペース改善：文字起こしの発話ターン分割と英語見出し表記を最適化"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "342b3206b3096b42e4b0d64ed1154b59f0a02607d4b1f6ab71728f7b9d107f57",
-  "size": 33981212,
-  "source_sha": "2948cef9dbfff2ff75b7fefc802ac61616487cf9"
+  "sha256": "cc22db784b2ec52bfdcb4fb7fd1d6dc814bdd74e7dbdb75e94fb42d5dbe17f83",
+  "size": 34002701,
+  "source_sha": "fa4c5e45684c4b415d46a1b3fb8a7310b0545e88"
 }
