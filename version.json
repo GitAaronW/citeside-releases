@@ -1,30 +1,30 @@
 {
-  "version": "0.11.33",
-  "released": "2026-12-02",
-  "zip": "Citeside-v0.11.33.zip",
-  "notes": "🪟 彻底解决多窗口问题：默认唤醒并复用唯一原生 Citeside 主窗，消除 Chrome 一会开一窗的干扰，并补齐 MAS 能力开关与 WS 来源校验\n⚡ 长会流畅度大幅提升：移除本地同步账本锁与主线程阻塞，改用增量日志、rev 增量快照与后台 worker 线程，60 分钟长会事件循环延迟 p99 降低 60.7%\n🎙️ 采集协议 v2 与架构稳定性升级：新增会话状态机与带 continuationEpoch 的协议 v2，续录旧尾包零死锁、30 秒断网恢复零丢失，并修复日文界面语言漂移",
+  "version": "0.11.34",
+  "released": "2026-12-03",
+  "zip": "Citeside-v0.11.34.zip",
+  "notes": "📄 分享纪要杂志级视觉重刷：彻底废除 plain-text-v1 裸文本退化，升级主题卡片、粗体要点、行动/结论高亮卡与深浅主题适配，并按界面语言严格输出纯正中/英/日三语\n⚡ 事中出卡与长会极致流畅：解耦 Stage-2 深度核查不再阻塞下一轮 Stage-1 出卡，录制中跳过每 10 分钟同步全盘扫音频缓存（消除 1.8s 主线程冻结），并移除每 200ms 音频包自旋锁\n🎙️ 弱网与退出稳定性升级：优化 Volc 背压阈值至 160KB、新增云端账号瞬断 5 分钟宽限期、对齐录音小窗退出 12s 排空超时防止截断尾音",
   "notes_i18n": {
     "zh": [
-      "🪟 彻底解决多窗口问题：默认唤醒并复用唯一原生 Citeside 主窗，消除 Chrome 一会开一窗的干扰，并补齐 MAS 能力开关与 WS 来源校验",
-      "⚡ 长会流畅度大幅提升：移除本地同步账本锁与主线程阻塞，改用增量日志、rev 增量快照与后台 worker 线程，60 分钟长会事件循环延迟 p99 降低 60.7%",
-      "🎙️ 采集协议 v2 与架构稳定性升级：新增会话状态机与带 continuationEpoch 的协议 v2，续录旧尾包零死锁、30 秒断网恢复零丢失，并修复日文界面语言漂移"
+      "📄 分享纪要杂志级视觉重刷：彻底废除 plain-text-v1 裸文本退化，升级主题卡片、粗体要点、行动/结论高亮卡与深浅主题适配，并按界面语言严格输出纯正中/英/日三语",
+      "⚡ 事中出卡与长会极致流畅：解耦 Stage-2 深度核查不再阻塞下一轮 Stage-1 出卡，录制中跳过每 10 分钟同步全盘扫音频缓存（消除 1.8s 主线程冻结），并移除每 200ms 音频包自旋锁",
+      "🎙️ 弱网与退出稳定性升级：优化 Volc 背压阈值至 160KB、新增云端账号瞬断 5 分钟宽限期、对齐录音小窗退出 12s 排空超时防止截断尾音"
     ],
     "en": [
-      "🪟 Single-window stability: always wakes and reuses the single native Citeside window (eliminating duplicate Chrome app windows per meeting), with unified MAS capabilities and WS origin guard",
-      "⚡ 60.7% lower event-loop latency in long meetings: replaced blocking file locks with async telemetry, incremental journaling, rev-delta snapshots, and worker_threads offloading",
-      "🎙️ Capture Protocol v2 & core reliability: formal session state machine, epoch-tagged audio ingress with zero resumed-session deadlock, <3s crash recovery, and Japanese uiLang parity fix"
+      "📄 Editorial-grade shared meeting notes: replaced flat plain-text-v1 rendering with structured topic cards, bold-lead bullets, action/conclusion callouts, light/dark parity, and pure EN/ZH/JA SSR",
+      "⚡ Faster live cards & stutter-free long meetings: decoupled Stage-2 verification from Channel-1 wakes, deferred 10-minute audio cache sweeps while recording (eliminating 1.8s freezes), and removed 200ms audio spin-waits",
+      "🎙️ Weak-network & clean-exit resilience: tuned Volc backpressure buffer to 160KB, added 5-minute transient-network auth grace, and aligned capture quit drain watchdog to 12s"
     ],
     "ja": [
-      "🪟 シングルウィンドウ安定化：単一のネイティブ Citeside 主画面を常に再利用し、会議ごとの Chrome 重複ウィンドウを解消（MAS 機能フラグ＆WS Origin 検証を完備）",
-      "⚡ 長時間会議の応答性を大幅改善：同期ロック廃止・非同期テレメトリ・増分ジャーナル・worker_threads 化により、60 分会議のイベントループ遅延 p99 を 60.7% 削減",
-      "🎙️ 録音プロトコル v2 ＆信頼性強化：状態機械と epoch 付き音声受信により再録音デッドロックを解消し、30 秒切断からの復旧と日本語 UI 言語保持を修正"
+      "📄 共有議事録のエディトリアル刷新：plain-text-v1 の平坦表示を廃止し、トピックカード・太字箇条書き・アクション/結論コールアウト・ライト/ダーク対応・純粋な日英中 SSR を実現",
+      "⚡ カード応答＆長時間会議の快適化：Stage-2 検証を Stage-1 から非同期分離し、録音中の 10 分周期同期スイープと 200ms 音声スピンロックを解消",
+      "🎙️ 弱回線＆終了時の安定性強化：Volc バックプレッシャー閾値を 160KB に最適化、一時回線断の 5 分猶予と録音終了 12 秒ドレイン保護を追加"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "5d50a2210b1f1e33b63c05aa13176573f64d9a9f83ab5784a65cb95fb6c8a77d",
-  "size": 74270764,
-  "source_sha": "cc400d701a3c830add82c65ee2fcddb55a682b32"
+  "sha256": "4c5045a1551f1e6b787c1f2baaa809a06f97dbcacd148778e3f9ef10880e0137",
+  "size": 74275084,
+  "source_sha": "9ebfd6b73376f3d77e3c6bd73189e394bdeb67b3"
 }
