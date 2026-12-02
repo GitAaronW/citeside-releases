@@ -1,30 +1,30 @@
 {
-  "version": "0.11.31",
-  "released": "2026-12-01",
-  "zip": "Citeside-v0.11.31.zip",
-  "notes": "⚡ 事中情报卡 Stage-1 双跳韧性引擎：引入 Flash-Lite 固定版本对冲与 60s 熔断保护，配合 topicKey 90s 二次合并，出卡更稳更聚焦\n🏠 Granola 风格极简首页与精简顶栏：单列时间轴 + 动态底部避让；极简模式收紧为两行 ≤72px 顶栏并支持点踩立即静音\n📝 会议工作区转写与排版升级：优化实时转写分段切分与英文标题规范化，浏览与复盘更清晰",
+  "version": "0.11.32",
+  "released": "2026-12-02",
+  "zip": "Citeside-v0.11.32.zip",
+  "notes": "🃏 统一双窗情报卡片与 Outputs 升级：主窗与极简窗共享卡片渲染器，去除重复徽章，重刷 Outputs 列表/详情与规范单位显示\n🌐 全链路语言统一与实时转写双语：英文/中文/日文界面严格零混杂，新增低成本合批实时双语转写，并将 Stage-1 延迟与对冲率降至 0% 级\n💬 Granola 级会中问答与续录稳定性：修复问答抽屉点击重开、更新条防遮挡与账本锁误拦，升级结构化要点问答，并修复续录音频序列与 Volc 断线恢复",
   "notes_i18n": {
     "zh": [
-      "⚡ 事中情报卡 Stage-1 双跳韧性引擎：引入 Flash-Lite 固定版本对冲与 60s 熔断保护，配合 topicKey 90s 二次合并，出卡更稳更聚焦",
-      "🏠 Granola 风格极简首页与精简顶栏：单列时间轴 + 动态底部避让；极简模式收紧为两行 ≤72px 顶栏并支持点踩立即静音",
-      "📝 会议工作区转写与排版升级：优化实时转写分段切分与英文标题规范化，浏览与复盘更清晰"
+      "🃏 统一双窗情报卡片与 Outputs 升级：主窗与极简窗共享卡片渲染器，去除重复徽章，重刷 Outputs 列表/详情与规范单位显示",
+      "🌐 全链路语言统一与实时转写双语：英文/中文/日文界面严格零混杂，新增低成本合批实时双语转写，并将 Stage-1 延迟与对冲率降至 0% 级",
+      "💬 Granola 级会中问答与续录稳定性：修复问答抽屉点击重开、更新条防遮挡与账本锁误拦，升级结构化要点问答，并修复续录音频序列与 Volc 断线恢复"
     ],
     "en": [
-      "⚡ Resilient two-hop Stage-1 proactive card engine: pinned Flash-Lite hedging with 60s circuit breaker and 90s topicKey secondary merge for faster, cleaner live cards",
-      "🏠 Granola-style Home & compact Lite mode: single-column timeline with dynamic dock clearance, two-row <=72px Lite topbar, and immediate 👎 mute",
-      "📝 Meeting Workspace polish: improved live transcript turn splitting and English heading normalization"
+      "🃏 Unified proactive cards & Outputs redesign: shared renderer across Workspace and Lite, clean status pills, single-row toolbar, and normalized metric units",
+      "🌐 Single-source uiLang & live bilingual transcript: strict ZH/EN/JA UI purity, batched low-cost bilingual live transcript, and adaptive Stage-1 latency & hedging",
+      "💬 Granola-grade live Q&A & recording resilience: instant drawer reopen, non-blocking update banner, ledger-lock-safe structured Q&A, and resumed-session audio / Volc recovery"
     ],
     "ja": [
-      "⚡ Stage-1 リアルタイムカード二段エンジン強化：固定版 Flash-Lite ヘッジ・60秒サーキットブレーカーと 90秒 topicKey 二次マージにより、高速かつノイズの少ない通知を実現",
-      "🏠 Granola 風ホーム＆スリム化したライトモード：単一カラムタイムラインと動的ドック余白調整、2行 ≤72px トップバーおよび 👎 即時ミュートに対応",
-      "📝 会議ワークスペース改善：文字起こしの発話ターン分割と英語見出し表記を最適化"
+      "🃏 カード描画統一＆Outputs 刷新：メイン画面とライト画面の共通レンダラー、状態ピル・単一行ツールバー・単位表記の正規化",
+      "🌐 言語一元化＆リアルタイム二言語文字起こし：ZH/EN/JA の UI 純度保証、低コスト一括翻訳、Stage-1 遅延とヘッジ率の大幅改善",
+      "💬 Granola 級の会議中 Q&A＆録音復旧強化：チャット引き出し即時再展開、更新バー非遮蔽化、構造化回答および再録音・Volc 復旧の安定化"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "cc22db784b2ec52bfdcb4fb7fd1d6dc814bdd74e7dbdb75e94fb42d5dbe17f83",
-  "size": 34002701,
-  "source_sha": "fa4c5e45684c4b415d46a1b3fb8a7310b0545e88"
+  "sha256": "c6673baa43a8af922bdfdb07f81a27963271f99bcfe13bc5e87379e8500fa053",
+  "size": 34262481,
+  "source_sha": "a3b3890f1f0fc4eb6cca63a27fbf81855c281be9"
 }
