@@ -1,31 +1,31 @@
 {
-  "version": "0.11.34",
+  "version": "0.11.35",
   "released": "2026-12-03",
-  "zip": "Citeside-v0.11.34.zip",
-  "notes": "📄 分享纪要杂志级视觉重刷：彻底废除 plain-text-v1 裸文本退化，升级主题卡片、粗体要点、行动/结论高亮卡与深浅主题适配，并按界面语言严格输出纯正中/英/日三语\n⚡ 事中出卡与长会极致流畅：解耦 Stage-2 深度核查不再阻塞下一轮 Stage-1 出卡，录制中跳过每 10 分钟同步全盘扫音频缓存（消除 1.8s 主线程冻结），并移除每 200ms 音频包自旋锁\n🎙️ 弱网与退出稳定性升级：优化 Volc 背压阈值至 160KB、新增云端账号瞬断 5 分钟宽限期、对齐录音小窗退出 12s 排空超时防止截断尾音",
+  "zip": "Citeside-v0.11.35.zip",
+  "notes": "🧠 主动智能 v2 全面升级：重塑锚点契约与确定性数字渲染，Stage-2 仅核查原话与隐含假设并输出四态结论，新增身份化卡片原地升级与 3 分钟语义去重安全网，同时提升 Stage-1 输出上限防止截断\n🔕 双窗静默流折叠与三语纯度锁：上线三级展示面路由与本地 Beta 后验采纳率学习，主窗与极简窗同源折叠低优先级卡片（「+N 条低优先级」），并锁定三语输出纯度\n🧹 Jev 热路径彻底退役：移除冗余 Jev 网络热路径并在 /health 保留 retired 状态遥测，保持 60 分钟长会事件循环 p99 ≤ 11ms 极致流畅",
   "notes_i18n": {
     "zh": [
-      "📄 分享纪要杂志级视觉重刷：彻底废除 plain-text-v1 裸文本退化，升级主题卡片、粗体要点、行动/结论高亮卡与深浅主题适配，并按界面语言严格输出纯正中/英/日三语",
-      "⚡ 事中出卡与长会极致流畅：解耦 Stage-2 深度核查不再阻塞下一轮 Stage-1 出卡，录制中跳过每 10 分钟同步全盘扫音频缓存（消除 1.8s 主线程冻结），并移除每 200ms 音频包自旋锁",
-      "🎙️ 弱网与退出稳定性升级：优化 Volc 背压阈值至 160KB、新增云端账号瞬断 5 分钟宽限期、对齐录音小窗退出 12s 排空超时防止截断尾音"
+      "🧠 主动智能 v2 全面升级：重塑锚点契约与确定性数字渲染，Stage-2 仅核查原话与隐含假设并输出四态结论，新增身份化卡片原地升级与 3 分钟语义去重安全网，同时提升 Stage-1 输出上限防止截断",
+      "🔕 双窗静默流折叠与三语纯度锁：上线三级展示面路由与本地 Beta 后验采纳率学习，主窗与极简窗同源折叠低优先级卡片（「+N 条低优先级」），并锁定三语输出纯度",
+      "🧹 Jev 热路径彻底退役：移除冗余 Jev 网络热路径并在 /health 保留 retired 状态遥测，保持 60 分钟长会事件循环 p99 ≤ 11ms 极致流畅"
     ],
     "en": [
-      "📄 Editorial-grade shared meeting notes: replaced flat plain-text-v1 rendering with structured topic cards, bold-lead bullets, action/conclusion callouts, light/dark parity, and pure EN/ZH/JA SSR",
-      "⚡ Faster live cards & stutter-free long meetings: decoupled Stage-2 verification from Channel-1 wakes, deferred 10-minute audio cache sweeps while recording (eliminating 1.8s freezes), and removed 200ms audio spin-waits",
-      "🎙️ Weak-network & clean-exit resilience: tuned Volc backpressure buffer to 160KB, added 5-minute transient-network auth grace, and aligned capture quit drain watchdog to 12s"
+      "🧠 Proactive Intel v2: anchor-gated card contracts with deterministic trilingual number rendering, 4-state anti-hallucination Stage-2 verification on verbatim quotes & implicit assumptions, in-place card upgrades with 3-min semantic dedup, and raised Stage-1 token budget",
+      "🔕 Quiet-stream dual-window UI & language purity: 3-tier surface routing with local SQLite Beta posterior feedback, unified \"+N low-priority\" folding across main and lite windows, and strict EN/ZH/JA output purity lock",
+      "🧹 Jev hotpath retirement: removed legacy Jev network hotpath while reporting retired status on /health, keeping 60-minute meeting event-loop p99 under 11ms"
     ],
     "ja": [
-      "📄 共有議事録のエディトリアル刷新：plain-text-v1 の平坦表示を廃止し、トピックカード・太字箇条書き・アクション/結論コールアウト・ライト/ダーク対応・純粋な日英中 SSR を実現",
-      "⚡ カード応答＆長時間会議の快適化：Stage-2 検証を Stage-1 から非同期分離し、録音中の 10 分周期同期スイープと 200ms 音声スピンロックを解消",
-      "🎙️ 弱回線＆終了時の安定性強化：Volc バックプレッシャー閾値を 160KB に最適化、一時回線断の 5 分猶予と録音終了 12 秒ドレイン保護を追加"
+      "🧠 プロアクティブ知能 v2 全面刷新：アンカー契約と決定論的な数値フォーマットを導入、Stage-2 は原文引用と暗黙前提を 4 状態検証し、同一トピックのインプレース更新と 3 分間意味重複排除を実装",
+      "🔕 デュアルウィンドウ静音ストリーム＆言語純度ロック：3 段階サーフェスルーティングとローカル Beta 事後学習を導入、メイン画面・ライト画面で「+N 件の低優先度」を共通折りたたみし、日英中の言語純度を厳格保持",
+      "🧹 Jev ホットパス完全退役：旧 Jev ネットワーク経路を撤去し /health に retired ステータスを保持、60 分会議でもイベントループ遅延 p99 ≤ 11ms を維持"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "4c5045a1551f1e6b787c1f2baaa809a06f97dbcacd148778e3f9ef10880e0137",
-  "size": 74275084,
-  "source_sha": "9ebfd6b73376f3d77e3c6bd73189e394bdeb67b3",
+  "sha256": "7ca4da956f1525803a1facc2cc85d6c3591980324202614a05a13130c1da0978",
+  "size": 74294810,
+  "source_sha": "ae255aa2f987434caa20cfdf6484f629338d2935",
   "feed_prefix": "runtime-v2/"
 }
