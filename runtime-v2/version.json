@@ -1,31 +1,31 @@
 {
-  "version": "0.11.36",
-  "released": "2026-12-03",
-  "zip": "Citeside-v0.11.36.zip",
-  "notes": "📸 共享屏幕智能快照与本机 Vision OCR：基于系统 SCContentSharingPicker 显式选窗与 3 秒 Meet 标签页守卫，完全离端识别中/英/日幻灯片文本与数字，原始截图永不默认上传\n⚡ 口头 vs 幻灯片冲突实时核查：主脑纯文本注入去重后的幻灯片上下文，自动捕捉发言数字与屏幕展示不一致并附带可点击快照缩略图溯源，复杂图表支持有界异步兜底\n🎛️ 双窗同步快照控件与隐私默认关闭：主窗与极简窗同步上线默认关闭的自动截屏开关、常驻手动「📸 快照」按钮、首次 JIT 隐私说明与非 Meet 标签页暂停提示",
+  "version": "0.11.37",
+  "released": "2026-12-04",
+  "zip": "Citeside-v0.11.37.zip",
+  "notes": "🎨 Apple macOS HIG 全量 UI 整改：自动截屏与选窗移入 Settings → Privacy，双窗顶栏收拢为单色 SF 相机 SVG 图标（零 emoji、零重叠），并修复小窗水平溢出、顶栏错位与设置齿轮切换退化\n⚡ Active 模式召回与跨语言溯源增强：提升 Active 主动出卡召回率，强制原语言检索词与原话引用校验，避免跨语种检索偏差\n🔢 中文汉字数字解析修复：精准解析中文口述中的汉字数字（如「三百万」「十二点五」），提升财务与指标核查准确率",
   "notes_i18n": {
     "zh": [
-      "📸 共享屏幕智能快照与本机 Vision OCR：基于系统 SCContentSharingPicker 显式选窗与 3 秒 Meet 标签页守卫，完全离端识别中/英/日幻灯片文本与数字，原始截图永不默认上传",
-      "⚡ 口头 vs 幻灯片冲突实时核查：主脑纯文本注入去重后的幻灯片上下文，自动捕捉发言数字与屏幕展示不一致并附带可点击快照缩略图溯源，复杂图表支持有界异步兜底",
-      "🎛️ 双窗同步快照控件与隐私默认关闭：主窗与极简窗同步上线默认关闭的自动截屏开关、常驻手动「📸 快照」按钮、首次 JIT 隐私说明与非 Meet 标签页暂停提示"
+      "🎨 Apple macOS HIG 全量 UI 整改：自动截屏与选窗移入 Settings → Privacy，双窗顶栏收拢为单色 SF 相机 SVG 图标（零 emoji、零重叠），并修复小窗水平溢出、顶栏错位与设置齿轮切换退化",
+      "⚡ Active 模式召回与跨语言溯源增强：提升 Active 主动出卡召回率，强制原语言检索词与原话引用校验，避免跨语种检索偏差",
+      "🔢 中文汉字数字解析修复：精准解析中文口述中的汉字数字（如「三百万」「十二点五」），提升财务与指标核查准确率"
     ],
     "en": [
-      "📸 Shared-screen snapshots & on-device Vision OCR: explicit macOS SCContentSharingPicker window selection with a 3s Meet tab guard and offline EN/ZH/JA text recognition—raw screenshots stay local by default",
-      "⚡ Live slide-vs-speech conflict detection: injects deduplicated slide text into the proactive brain to flag spoken-vs-slide discrepancies with clickable snapshot thumbnails, plus bounded async fallback for dense charts",
-      "🎛️ Dual-window snapshot controls (off by default): unified Auto-capture toggle (default off), always-on manual Snapshot button, first-time privacy explainer, and paused-tab badge across both main and lite windows"
+      "🎨 Apple macOS HIG full UI sweep: moved Auto-capture and window picker into Settings → Privacy, refined main & lite toolbars to a monochrome SF camera SVG icon (zero emoji, zero overlap/overflow across all 5 surfaces), and fixed 3 legacy layout bugs",
+      "⚡ Active mode recall & cross-language grounding: boosted Active mode card recall and enforced original-language search queries and verbatim quote verification to eliminate cross-language drift",
+      "🔢 Chinese kanji numeral parsing: accurately parses spoken Chinese kanji numerals in transcripts for sharper financial and metric verification"
     ],
     "ja": [
-      "📸 画面共有スナップショット＆オンデバイス Vision OCR：SCContentSharingPicker による明示的ウィンドウ選択と 3 秒 Meet タブガードを搭載し、日英中スライドを完全ローカルで文字認識（生画像は既定で非送信）",
-      "⚡ 発言 vs スライド矛盾のリアルタイム検知：重複排除したスライド文字をプロアクティブ脳にテキスト注入し、数値の食い違いをサムネイル出典付きで即時提示、複雑なグラフも上限付き非同期解析に対応",
-      "🎛️ デュアルウィンドウ撮影コントロール（既定オフ）：メイン・ライト両画面に既定オフの自動撮影トグル、常時使える手動「📸 スナップショット」ボタン、初回プライバシー案内、一時停止バッジを統一実装"
+      "🎨 Apple macOS HIG 準拠の全面 UI 刷新：自動撮影トグルとウィンドウ選択を「設定 → プライバシー」へ移動し、メイン・ライト両ツールバーを単色 SF カメラ SVG アイコンに統一（絵文字ゼロ・全 5 画面で重なり/横溢れゼロ）",
+      "⚡ Active モードの再現率＆多言語グラウンディング強化：Active モードのカード出現率を向上させ、原語検索クエリと原文引用の厳格照合により翻訳時のズレを解消",
+      "🔢 漢数字パーサーの修正：会議発話中の漢数字を正確に解析し、数値・指標のリアルタイム検証精度を向上"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "59542a2fd1260dd30224e8663a3d9d40a4be717383da65ab3bbe763f64be3bae",
-  "size": 74426051,
-  "source_sha": "f410b5e833152f10a96bfa4175098cc4e14ee4d3",
+  "sha256": "904195a764b80f9ce5e578bab631ba55234c66c3990c406be237a18ee05746f4",
+  "size": 74433051,
+  "source_sha": "d374b060bd44d300122ea52afc7ba94dee52962a",
   "feed_prefix": "runtime-v2/"
 }
