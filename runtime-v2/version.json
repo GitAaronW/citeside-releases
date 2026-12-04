@@ -1,28 +1,28 @@
 {
-  "version": "0.11.38",
+  "version": "0.11.39",
   "released": "2026-12-04",
-  "zip": "Citeside-v0.11.38.zip",
-  "notes": "🔕 静默流字段透传修复：在 InsightFeed.expertCard 保留 surface、verdict、sourceMode 与 slideRef 字段，使已证实（confirmed）核查卡干净折叠进静默流，不再打断主界面信息流\n🌐 Outputs 首屏标题本地化修复：修复英文界面下首次渲染 Outputs 摘要标题时未即时应用本地化文案的问题",
+  "zip": "Citeside-v0.11.39.zip",
+  "notes": "✅ 已核实卡片直接展开 + 柔和绿标：主窗与极简小窗直接内联展开已核实（confirmed）事实核查卡，采用 Apple HIG 柔和绿色「已核实 ✓ / Verified ✓ / 確認済み ✓」徽标，零红色告警样式\n✨ 移除低优先级折叠抽屉：取消「+N 条低优先级」折叠抽屉，红色警示样式仅保留给纠错提醒，让事中信息流一目了然",
   "notes_i18n": {
     "zh": [
-      "🔕 静默流字段透传修复：在 InsightFeed.expertCard 保留 surface、verdict、sourceMode 与 slideRef 字段，使已证实（confirmed）核查卡干净折叠进静默流，不再打断主界面信息流",
-      "🌐 Outputs 首屏标题本地化修复：修复英文界面下首次渲染 Outputs 摘要标题时未即时应用本地化文案的问题"
+      "✅ 已核实卡片直接展开 + 柔和绿标：主窗与极简小窗直接内联展开已核实（confirmed）事实核查卡，采用 Apple HIG 柔和绿色「已核实 ✓」徽标，零红色告警样式",
+      "✨ 移除低优先级折叠抽屉：取消「+N 条低优先级」折叠抽屉，红色警示样式仅保留给纠错提醒，让事中信息流一目了然"
     ],
     "en": [
-      "🔕 Quiet-stream passthrough fix: preserved surface, verdict, sourceMode, and slideRef in InsightFeed.expertCard so confirmed fact-check cards collapse cleanly into the quiet stream instead of interrupting the main feed",
-      "🌐 Outputs first-paint localization fix: localized Outputs summary headings on first render in the English UI"
+      "✅ Inline confirmed fact-checks with soft-green badge: expand confirmed fact-check cards directly inline in Main Workspace & Lite with a calm Apple HIG soft-green Verified ✓ badge and zero red alert styling",
+      "✨ Cleaner live stream: removed the collapsed +N low-priority drawer and reserved red alert styling exclusively for factual corrections"
     ],
     "ja": [
-      "🔕 静かストリームのフィールド引き継ぎ修正：InsightFeed.expertCard で surface・verdict・sourceMode・slideRef を保持し、確認済み（confirmed）ファクトチェックカードがメインフィードを遮らず静かストリームへ適切に折りたたまれるように改善",
-      "🌐 Outputs 初回描画タイトルの多言語化修正：英語 UI で Outputs 要約見出しが初回レンダリング時から正しくローカライズされるよう修正"
+      "✅ 確認済みカードのインライン展開＆柔和な緑バッジ：メイン画面・ライト画面で確認済み（confirmed）ファクトチェックを直接展開し、Apple HIG 準拠の落ち着いた緑色「確認済み ✓」バッジで表示（赤色警告ゼロ）",
+      "✨ 折りたたみドロワーを廃止：「+N 件の低優先度」ドロワーを廃止し、赤色アラートを誤り訂正カード専用に統一"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "5406fc2c8d792bbe47dba67c022f6af08b836c2a784b0b64706ec7caf9e06e5a",
-  "size": 74429550,
-  "source_sha": "35aecd407110d0ec0c1a4d5d7c96e6e775281b05",
+  "sha256": "b1b141ba3cf04f26e543c50a275f1c6b3e5409f70a6ae8b42e898f1efbfb23df",
+  "size": 74433734,
+  "source_sha": "aaac394e5ca74b111109a59174660971abb355c3",
   "feed_prefix": "runtime-v2/"
 }
