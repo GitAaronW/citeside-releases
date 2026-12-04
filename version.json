@@ -1,30 +1,27 @@
 {
-  "version": "0.11.37",
+  "version": "0.11.38",
   "released": "2026-12-04",
-  "zip": "Citeside-v0.11.37.zip",
-  "notes": "🎨 Apple macOS HIG 全量 UI 整改：自动截屏与选窗移入 Settings → Privacy，双窗顶栏收拢为单色 SF 相机 SVG 图标（零 emoji、零重叠），并修复小窗水平溢出、顶栏错位与设置齿轮切换退化\n⚡ Active 模式召回与跨语言溯源增强：提升 Active 主动出卡召回率，强制原语言检索词与原话引用校验，避免跨语种检索偏差\n🔢 中文汉字数字解析修复：精准解析中文口述中的汉字数字（如「三百万」「十二点五」），提升财务与指标核查准确率",
+  "zip": "Citeside-v0.11.38.zip",
+  "notes": "🔕 静默流字段透传修复：在 InsightFeed.expertCard 保留 surface、verdict、sourceMode 与 slideRef 字段，使已证实（confirmed）核查卡干净折叠进静默流，不再打断主界面信息流\n🌐 Outputs 首屏标题本地化修复：修复英文界面下首次渲染 Outputs 摘要标题时未即时应用本地化文案的问题",
   "notes_i18n": {
     "zh": [
-      "🎨 Apple macOS HIG 全量 UI 整改：自动截屏与选窗移入 Settings → Privacy，双窗顶栏收拢为单色 SF 相机 SVG 图标（零 emoji、零重叠），并修复小窗水平溢出、顶栏错位与设置齿轮切换退化",
-      "⚡ Active 模式召回与跨语言溯源增强：提升 Active 主动出卡召回率，强制原语言检索词与原话引用校验，避免跨语种检索偏差",
-      "🔢 中文汉字数字解析修复：精准解析中文口述中的汉字数字（如「三百万」「十二点五」），提升财务与指标核查准确率"
+      "🔕 静默流字段透传修复：在 InsightFeed.expertCard 保留 surface、verdict、sourceMode 与 slideRef 字段，使已证实（confirmed）核查卡干净折叠进静默流，不再打断主界面信息流",
+      "🌐 Outputs 首屏标题本地化修复：修复英文界面下首次渲染 Outputs 摘要标题时未即时应用本地化文案的问题"
     ],
     "en": [
-      "🎨 Apple macOS HIG full UI sweep: moved Auto-capture and window picker into Settings → Privacy, refined main & lite toolbars to a monochrome SF camera SVG icon (zero emoji, zero overlap/overflow across all 5 surfaces), and fixed 3 legacy layout bugs",
-      "⚡ Active mode recall & cross-language grounding: boosted Active mode card recall and enforced original-language search queries and verbatim quote verification to eliminate cross-language drift",
-      "🔢 Chinese kanji numeral parsing: accurately parses spoken Chinese kanji numerals in transcripts for sharper financial and metric verification"
+      "🔕 Quiet-stream passthrough fix: preserved surface, verdict, sourceMode, and slideRef in InsightFeed.expertCard so confirmed fact-check cards collapse cleanly into the quiet stream instead of interrupting the main feed",
+      "🌐 Outputs first-paint localization fix: localized Outputs summary headings on first render in the English UI"
     ],
     "ja": [
-      "🎨 Apple macOS HIG 準拠の全面 UI 刷新：自動撮影トグルとウィンドウ選択を「設定 → プライバシー」へ移動し、メイン・ライト両ツールバーを単色 SF カメラ SVG アイコンに統一（絵文字ゼロ・全 5 画面で重なり/横溢れゼロ）",
-      "⚡ Active モードの再現率＆多言語グラウンディング強化：Active モードのカード出現率を向上させ、原語検索クエリと原文引用の厳格照合により翻訳時のズレを解消",
-      "🔢 漢数字パーサーの修正：会議発話中の漢数字を正確に解析し、数値・指標のリアルタイム検証精度を向上"
+      "🔕 静かストリームのフィールド引き継ぎ修正：InsightFeed.expertCard で surface・verdict・sourceMode・slideRef を保持し、確認済み（confirmed）ファクトチェックカードがメインフィードを遮らず静かストリームへ適切に折りたたまれるように改善",
+      "🌐 Outputs 初回描画タイトルの多言語化修正：英語 UI で Outputs 要約見出しが初回レンダリング時から正しくローカライズされるよう修正"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "904195a764b80f9ce5e578bab631ba55234c66c3990c406be237a18ee05746f4",
-  "size": 74433051,
-  "source_sha": "d374b060bd44d300122ea52afc7ba94dee52962a"
+  "sha256": "5406fc2c8d792bbe47dba67c022f6af08b836c2a784b0b64706ec7caf9e06e5a",
+  "size": 74429550,
+  "source_sha": "35aecd407110d0ec0c1a4d5d7c96e6e775281b05"
 }
