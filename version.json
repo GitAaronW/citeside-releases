@@ -1,27 +1,27 @@
 {
-  "version": "0.11.39",
+  "version": "0.11.40",
   "released": "2026-12-04",
-  "zip": "Citeside-v0.11.39.zip",
-  "notes": "✅ 已核实卡片直接展开 + 柔和绿标：主窗与极简小窗直接内联展开已核实（confirmed）事实核查卡，采用 Apple HIG 柔和绿色「已核实 ✓ / Verified ✓ / 確認済み ✓」徽标，零红色告警样式\n✨ 移除低优先级折叠抽屉：取消「+N 条低优先级」折叠抽屉，红色警示样式仅保留给纠错提醒，让事中信息流一目了然",
+  "zip": "Citeside-v0.11.40.zip",
+  "notes": "🛡️ TLA+ 形式化验证与 24 项并发状态机加固：引入 Top-4 Leslie Lamport TLA+ 规格与零依赖 BFS 模型检测器，系统修复录会会话、采集协议 v2、主动智能、共享屏幕快照、事中深研与会后 Worker 的 24 处并发与状态机隐患\n📸 手动快照与快速重开修复：修复关闭自动截屏时手动快照无法送达、快速结束并重开会议时事中深研卡死（wedge）问题，并加固优雅退出与中/日 Stage-2 原话引用不翻译规则",
   "notes_i18n": {
     "zh": [
-      "✅ 已核实卡片直接展开 + 柔和绿标：主窗与极简小窗直接内联展开已核实（confirmed）事实核查卡，采用 Apple HIG 柔和绿色「已核实 ✓」徽标，零红色告警样式",
-      "✨ 移除低优先级折叠抽屉：取消「+N 条低优先级」折叠抽屉，红色警示样式仅保留给纠错提醒，让事中信息流一目了然"
+      "🛡️ TLA+ 形式化验证与 24 项并发状态机加固：引入 Top-4 TLA+ 规格与零依赖 BFS 模型检测器，系统修复录会会话、采集协议 v2、主动智能、共享屏幕快照、事中深研与会后 Worker 的 24 处并发与状态机隐患",
+      "📸 手动快照、快速重开与原话引用修复：修复关闭自动截屏时手动快照无法送达、快速重开会议时事中深研卡死问题，并加固优雅退出及中/日 Stage-2 原话引用不翻译规则"
     ],
     "en": [
-      "✅ Inline confirmed fact-checks with soft-green badge: expand confirmed fact-check cards directly inline in Main Workspace & Lite with a calm Apple HIG soft-green Verified ✓ badge and zero red alert styling",
-      "✨ Cleaner live stream: removed the collapsed +N low-priority drawer and reserved red alert styling exclusively for factual corrections"
+      "🛡️ TLA+ formal verification & 24 concurrency/state-machine fixes: added Top-4 Leslie Lamport TLA+ specs with a zero-dependency BFS model checker and resolved 24 concurrency and state-machine issues across Recording Session, Capture Protocol v2, Proactive Intelligence, Shared-Screen Snapshots, Live Research, and Post-Meeting Worker",
+      "📸 Manual snapshots, fast-restart & verbatim quote fixes: fixed manual snapshot delivery when auto-capture is off, prevented fast-restart Live Research wedges, hardened graceful shutdown, and mirrored the verbatim non-translated quote rule in ZH/JA Stage-2 prompts"
     ],
     "ja": [
-      "✅ 確認済みカードのインライン展開＆柔和な緑バッジ：メイン画面・ライト画面で確認済み（confirmed）ファクトチェックを直接展開し、Apple HIG 準拠の落ち着いた緑色「確認済み ✓」バッジで表示（赤色警告ゼロ）",
-      "✨ 折りたたみドロワーを廃止：「+N 件の低優先度」ドロワーを廃止し、赤色アラートを誤り訂正カード専用に統一"
+      "🛡️ TLA+ 形式検証と 24 件の並行状態遷移バグ修正：Top-4 Leslie Lamport TLA+ 仕様およびゼロ依存 BFS モデルチェッカーを導入し、録音セッション・キャプチャプロトコル v2・プロアクティブ知能・共有画面スナップショット・ライブ深掘り・会議後ワーカーの 24 件の並行性・状態遷移の不具合を修正",
+      "📸 手動スナップショット・高速再開・原文引用の修正：自動キャプチャ無効時の手動スナップショット配信不具合と会議の高速再開時のライブ深掘りスタックを解消し、グレースフルシャットダウンと中/日 Stage-2 原文非翻訳ルールを強化"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "b1b141ba3cf04f26e543c50a275f1c6b3e5409f70a6ae8b42e898f1efbfb23df",
-  "size": 74433734,
-  "source_sha": "aaac394e5ca74b111109a59174660971abb355c3"
+  "sha256": "c2bf1d6511519c9eec1cbcb458773f0d9a769ad28421cff9362894773ee346a3",
+  "size": 74432751,
+  "source_sha": "98e54611c12287e79882576f95efade13674555a"
 }
