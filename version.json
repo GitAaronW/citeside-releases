@@ -1,27 +1,27 @@
 {
-  "version": "0.11.41",
-  "released": "2026-12-04",
-  "zip": "Citeside-v0.11.41.zip",
-  "notes": "⚡ 极致提速与成本优化：work-hub v2 存储瘦身 -88.5%（附 v1 冻结保护与 SHA-256 校验及设置页孤儿内联清理）、历史会议冷启动提速 18 倍（3997ms→223ms）\n🧠 会后摘要与事中缓存增效：会后转写压缩 -60.7% 并启用转写前置隐式缓存（并发 ≤3）、Stage-1 载荷按变更频度重排、usage.jsonl 记录 cached token 遥测，以及 Stage-2 场内归一化搜索词复用",
+  "version": "0.11.42",
+  "released": "2026-12-05",
+  "zip": "Citeside-v0.11.42.zip",
+  "notes": "✨ 全应用 Apple macOS 原生视觉修复：修复左侧栏 21 处已暂停研究徽标挤压、搜索框裁切、分组吸顶标题与极简小窗 380px 输入占位符截断，并补齐 UI 布局 CI 门禁\n🎛️ macOS Sequoia 系统设置与小窗精修：设置页全面升级极简 SF 图标与内嵌分组卡片，极简小窗升级 Apple Voice Memos 绯红 Listen 按钮与 macOS 原生分段控件",
   "notes_i18n": {
     "zh": [
-      "⚡ 极致提速与存储瘦身：work-hub v2 瘦身 -88.5%（含 v1 冻结备份与 SHA-256 校验、设置页清理孤儿内联按钮），历史会议冷启动提速 18 倍（3997ms→223ms）",
-      "🧠 隐式提示词缓存与检索复用：会后转写压缩 -60.7% + 转写前置缓存前缀（并发 ≤3）、Stage-1 载荷频度重排、usage.jsonl 新增 cached token 遥测，以及 Stage-2 场内归一化检索词复用"
+      "✨ 全应用 Apple macOS 原生视觉修复：修复左侧栏 21 处已暂停研究徽标挤压、搜索框裁切、分组吸顶标题与极简小窗 380px 输入占位符截断，并补齐 UI 布局 CI 门禁",
+      "🎛️ macOS Sequoia 系统设置与小窗精修：设置页全面升级极简 SF 图标与内嵌分组卡片，极简小窗升级 Apple Voice Memos 绯红 Listen 按钮与 macOS 原生分段控件"
     ],
     "en": [
-      "⚡ 18x faster meeting cold-open & -88.5% storage slimming: work-hub v2 slimming with frozen v1 SHA-256 verification and Settings orphan cleanup button, plus parallel cold-open fast-path (3997ms→223ms)",
-      "🧠 Prompt caching & cost efficiency: -60.7% compact post-meeting transcripts with transcript-first implicit cache prefix (concurrency ≤3), Stage-1 frequency-ordered payload, cached token telemetry in usage.jsonl, and Stage-2 in-session normalized search query reuse"
+      "✨ Full-app macOS native UI display fixes: resolved 21 squished Paused research badges in the left sidebar, fixed search input clipping, sticky section headers, and Lite 380px composer placeholder truncation, plus a live UI layout CI gate",
+      "🎛️ macOS Sequoia System Settings & Lite polish: upgraded Settings with minimal SF icons and inset grouped cards, and refined the Lite window with a Voice Memos Crimson Listen button and native macOS segmented controls"
     ],
     "ja": [
-      "⚡ 会議コールドオープン 18 倍高速化＆ストレージ -88.5% 削減：v1 凍結保護・SHA-256 検証および設定画面の孤立データ整理ボタンを備えた work-hub v2 スリム化と、並列高速オープン（3997ms→223ms）",
-      "🧠 プロンプトキャッシュ＆コスト最適化：会議後文字起こし -60.7% 圧縮＋文字起こし先頭キャッシュプレフィックス（並列 ≤3）、Stage-1 ペイロード頻度順再配置、usage.jsonl の cached トークン計測、Stage-2 セッション内正規化検索クエリ再利用"
+      "✨ アプリ全体の macOS ネイティブ表示修正：左サイドバーの「一時停止中」バッジ潰れ 21 箇所、検索欄の見切れ、スティッキー見出し、Lite 380px 入力プレースホルダー途切れを修正し UI レイアウト CI ゲートを追加",
+      "🎛️ macOS Sequoia 風設定画面＆Lite ウィンドウ刷新：設定画面にミニマル SF アイコンとインセットグループカードを採用し、Lite ウィンドウの Voice Memos 風クリムゾン Listen ボタンと macOS セグメントコントロールを洗練"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "6be699d309b1bf40c053f33d39501872395003922ac58eab13f6c47371b48e27",
-  "size": 74439401,
-  "source_sha": "2287fcc043a6453ea51fe7813561ea0437d148cf"
+  "sha256": "aa7a8c3d0da78fd5b4b7788096ac07624679443fa7f28a40a96d703303c2f6da",
+  "size": 74446453,
+  "source_sha": "4e4c35e3829361433339d5131c3b8c4432fba050"
 }
