@@ -1,28 +1,31 @@
 {
-  "version": "0.11.43",
-  "released": "2026-12-05",
-  "zip": "Citeside-v0.11.43.zip",
-  "notes": "✨ Pure Luminous Mac 全站视觉重塑：升级 240px 冷霜侧栏、3 张真实数据 Latest intel 陶瓷卡、无框 Today 与会议列表（内联 Paused 徽标与 12px 卡片计数）及 276px 三层径向底部柔光\n🪟 主窗与极简小窗同源收口及 Outputs/Settings 焕新：保留悬停卡片操作、居中录制胶囊与 5px 实时转写呼吸点；Outputs 升级双列陶瓷卡，Settings 原生 About 分组统一收纳版本、检查更新与反馈入口",
+  "version": "0.11.44",
+  "released": "2026-12-06",
+  "zip": "Citeside-v0.11.44.zip",
+  "notes": "✨ 原生 macOS 质感与首页精修：升级透明通顶标题栏、两层冷紫冰青微光磨砂侧栏、研究报告默认展开与内联 Paused/Resume、左下角柔光衔接及 4px 悬停极细滚动条\n🎯 恢复 Fact Check 强对比大字纠错 UI：主窗与极简小窗统一「灰字删除线旧值 → 大字加粗正确值」，完整支持中/英/日千分位数字与箭头纠错句式\n🌐 全球多语种实时转写与双语展示：接入云端统一流式网关（中文/中英走火山，西/葡/法/德/日等海外多语种自动混说），升级全语种 ISO-639-1 判定实现「同语种 1 行 / 异语种 2 行」",
   "notes_i18n": {
     "zh": [
-      "✨ Pure Luminous Mac 全站视觉重塑：升级 240px 冷霜侧栏、3 张真实数据 Latest intel 陶瓷卡、无框 Today 与会议列表（内联 Paused 徽标与 12px 卡片计数）及 276px 三层径向底部柔光",
-      "🪟 主窗与极简小窗同源收口及 Outputs/Settings 焕新：保留悬停卡片操作、居中录制胶囊与 5px 实时转写呼吸点；Outputs 升级双列陶瓷卡，Settings 原生 About 分组统一收纳版本、检查更新与反馈入口"
+      "✨ 原生 macOS 质感与首页精修：升级透明通顶标题栏、两层冷紫冰青微光磨砂侧栏、研究报告默认展开与内联 Paused/Resume、左下角柔光衔接及 4px 悬停极细滚动条",
+      "🎯 恢复 Fact Check 强对比大字纠错 UI：主窗与极简小窗统一「灰字删除线旧值 → 大字加粗正确值」，完整支持中/英/日千分位数字与箭头纠错句式",
+      "🌐 全球多语种实时转写与双语展示：接入云端统一流式网关（中文/中英走火山，西/葡/法/德/日等海外多语种自动混说），升级全语种 ISO-639-1 判定实现「同语种 1 行 / 异语种 2 行」"
     ],
     "en": [
-      "✨ Pure Luminous Mac full-site visual redesign: cool-frost 240px sidebar, 3 real-data Latest intel ceramic cards, unboxed Today & Meeting history with inline Paused pill and 12px card count, plus a wide 276px 3-layer radial bottom glow",
-      "🪟 Workspace & Lite dual-window parity + Outputs & Settings refresh: preserves hover-reveal card actions, centered recording capsule, and 5px live transcript breathing dot; upgrades Outputs to 2-column ceramic cards and Settings to native About grouping (version, Check for Updates, Send Feedback)"
+      "✨ Native macOS window chrome & Home polish: transparent full-bleed titlebar, 2-layer frosted luminous sidebar, default-expanded Research reports with inline Paused/Resume, seamless corner glow bridge, and 4px hover-only scrollbars",
+      "🎯 Restored high-impact Fact Check delta UI: unified strikethrough old value → bold large corrected value across Workspace & Lite, supporting EN/ZH/JA thousands-comma figures and arrow phrases",
+      "🌐 Global multilingual live transcription & bilingual captions: provider-agnostic cloud ASR v2 gateway (Volc for ZH/EN, Deepgram Nova-3 auto multilingual for ES/PT/FR/DE/JA) with full ISO-639-1 detection for strict 1-line same-language / 2-line bilingual display"
     ],
     "ja": [
-      "✨ Pure Luminous Mac 全画面ビジュアル刷新：クールフロスト 240px サイドバー、実データ連動の Latest intel セラミックカード 3 枚、枠なし Today＆会議履歴（インライン Paused ピル＆12px カード件数）、幅広 276px の 3 層ラジアル下部グローを採用",
-      "🪟 メイン＆Lite ウィンドウ統一と Outputs／Settings 刷新：ホバー表示カード操作、中央録音カプセル、5px リアルタイム文字起こし呼吸ドットを維持しつつ、Outputs を 2 列セラミックカード化、Settings のネイティブ About グループにバージョン・アップデート確認・フィードバックを集約"
+      "✨ macOS ネイティブ質感＆ホーム画面を刷新：透明タイトルバー、2層フロスト光彩サイドバー、研究レポートの初期展開とインライン Paused／Resume、角グローの自然な接続、4px ホバー極細スクロールバーに対応",
+      "🎯 Fact Check 強調比較 UI を復活：メイン画面・Lite 共通で「取り消し線の旧値 → 太字拡大の正しい値」を統一し、日・英・中の桁区切り数値や矢印表現に対応",
+      "🌐 多言語リアルタイム文字起こし＆バイリンガル表示：クラウド統合音声ゲートウェイ v2（中英は Volc、西・葡・仏・独・日などは自動多言語認識）と全言語 ISO-639-1 判定により、同言語 1 行／異言語 2 行を自動制御"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "16724828685386bf97be5f2293d9875c3915d46cfa4455ffec88a0c54cda27a0",
-  "size": 74463064,
-  "source_sha": "30312eb42d591c37f2f9f29c71f97262ab0d69cc",
+  "sha256": "aa4984c4186ed967b498646edb03777be8922da19a2428f9ea905219aa3152c1",
+  "size": 74479059,
+  "source_sha": "9fcee178124ea7db1429b48b63456f506f27dfda",
   "feed_prefix": "runtime-v2/"
 }
