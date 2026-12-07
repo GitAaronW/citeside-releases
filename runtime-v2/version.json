@@ -1,31 +1,31 @@
 {
-  "version": "0.11.45",
+  "version": "0.11.46",
   "released": "2026-12-07",
-  "zip": "Citeside-v0.11.45.zip",
-  "notes": "🧠 Brain v4 双车道事中情报与跨语种来源体验升级：前置零 Token 噪声闸门 + 快核查/深参谋双车道，英文/中/日界面自动匹配来源标题与引文释义（保留原文可查）、修复 1 source 单复数与引号排版，已证实（confirmed）零增量卡片回归静默折叠抽屉\n🛡️ TLA+ 形式化数学验证与 15 项状态机加固：建立 5 套 Leslie Lamport TLA+ 模型并通过 TLC 全状态空间穷举（10,677 状态 / 0 违约 / 0 死锁），系统修复收尾落盘竞态、孤儿日志恢复、断路器游标、外发状态同步、续场笔记防丢、ASR v2 缓冲与原生小窗交接隐患\n✨ 三语智能标题与摘要稳定性修复：透传模型截断标记并升级思考模型标题预算彻底消除半截标题（如 Post-194）、打通英文/日文实时标题与动态翻译上限，并清除讨论摘要模板化尾缀",
+  "zip": "Citeside-v0.11.46.zip",
+  "notes": "🌐 彻底根治英文/日文界面 Outputs 反复冒出中文「总结」：全链路本地化 review.js、meeting-minutes.js 与 i18n-dict 纪要标题，工作区 Outputs 优先展示真实会议标题并拦截通用节名占位\n🔍 40–60 分钟长会不断档核查与英文来源精修：事中联网搜索预算上限由 45 提升至 90（每 5 分钟动态+10），英文界面卡片脚注改用英文逗号与本地化来源名（杜绝中文顿号与未译标题渗漏），并去除已证实标题重复前缀与冗余引文\n🛡️ 云端并发安全同步加固：同步会议计量可重入事务修复（消除计费/退款外层事务冲突），并配合云端 ASR v2 动态中文热切火山与零依赖繁转简根治英文界面中文转写繁体问题",
   "notes_i18n": {
     "zh": [
-      "🧠 Brain v4 双车道事中情报与跨语种来源体验升级：前置零 Token 噪声闸门 + 快核查/深参谋双车道，英文/中/日界面自动匹配来源标题与引文释义（保留原文可查）、修复 1 source 单复数与引号排版，已证实（confirmed）零增量卡片回归静默折叠抽屉",
-      "🛡️ TLA+ 形式化数学验证与 15 项状态机加固：建立 5 套 Leslie Lamport TLA+ 模型并通过 TLC 全状态空间穷举（10,677 状态 / 0 违约 / 0 死锁），系统修复收尾落盘竞态、孤儿日志恢复、断路器游标、外发状态同步、续场笔记防丢、ASR v2 缓冲与原生小窗交接隐患",
-      "✨ 三语智能标题与摘要稳定性修复：透传模型截断标记并升级思考模型标题预算彻底消除半截标题（如 Post-194）、打通英文/日文实时标题与动态翻译上限，并清除讨论摘要模板化尾缀"
+      "🌐 彻底根治英文/日文界面 Outputs 反复冒出中文「总结」：全链路本地化 review.js、meeting-minutes.js 与 i18n-dict 纪要标题，工作区 Outputs 优先展示真实会议标题并拦截通用节名占位",
+      "🔍 40–60 分钟长会不断档核查与英文来源精修：事中联网搜索预算上限由 45 提升至 90（每 5 分钟动态+10），英文界面卡片脚注改用英文逗号与本地化来源名（杜绝中文顿号与未译标题渗漏），并去除已证实标题重复前缀与冗余引文",
+      "🛡️ 云端并发安全同步加固：同步会议计量可重入事务修复（消除计费/退款外层事务冲突），并配合云端 ASR v2 动态中文热切火山与零依赖繁转简根治英文界面中文转写繁体问题"
     ],
     "en": [
-      "🧠 Brain v4 Dual-Lane live intelligence & cross-language sources: 0-token noise gate + fast fact-check / deep strategist lanes, localized source titles & quote glosses (preserving verbatim original quotes), clean English source chips & '1 source' grammar, plus quiet disclosure folding for zero-delta confirmed checks",
-      "🛡️ Formal TLA+ mathematical verification & 15 state-machine fixes: 5 Leslie Lamport TLA+ specs exhaustively verified by TLC (10,677 states / 0 violations / 0 deadlocks), hardening session finalize durability, orphan recovery, circuit-breaker cursors, outbound send sync, continuation userNotes, ASR v2 flush, and native window handoff",
-      "✨ Reliable trilingual titles & summaries: propagates finishReason/outputTruncated across the Python bridge with thinking-safe budgets (eliminating mid-word truncations like 'Post-194'), live uiLang/Japanese title support, dynamic translation token caps, and boilerplate-free discussion summaries"
+      "🌐 Eliminated recurring Chinese \"总结\" leaks in EN/JA Outputs & minutes: localized review.js, meeting-minutes.js, and i18n-dict headings end-to-end, prioritizing real meeting titles over generic section headings",
+      "🔍 Long-meeting live fact-check resilience & clean EN card footers: scaled session search budget cap from 45 to 90 (+10 per 5 min), replaced CJK commas & raw Chinese headlines in English card footers with localized source titles, and stripped redundant \"Confirmed:\" title prefixes",
+      "🛡️ Hardened metering reentrancy & paired cloud ASR v2 Chinese fix: aligned reentrant SQLite transaction handling in meeting-meter alongside cloud ASR v2 dynamic Deepgram→Volc Mandarin hot-handoff"
     ],
     "ja": [
-      "🧠 Brain v4 デュアルレーン＆多言語ソース体験を強化：0トークン雑音ゲート＋高速ファクトチェック／深層参謀の2レーン化、日・英・中UIに合わせた出典タイトルと引用訳（原文併記）、低優先度の確認済みカード折りたたみに対応",
-      "🛡️ TLA+ 形式手法による数学的検証と15件の状態遷移バグ修正：5つの Leslie Lamport TLA+ 仕様を TLC で全状態探索（10,677状態／違反0／デッドロック0）し、終了永続化、孤児ログ復旧、サーキットブレーカー、送信同期、継続メモ保護、ASR v2、ネイティブ画面切替を堅牢化",
-      "✨ 3言語タイトル＆要約の安定性向上：出力途切れ検知と十分なトークン予算により途中切断（Post-194 等）を根絶、日本語18文字タイトル・動的翻訳上限・定型文除去に対応"
+      "🌐 英語・日本語 UI の Outputs に中国語「总结」が再発する根本原因を解消：review.js・meeting-minutes.js・辞書見出しを3言語完全対応し、実会議タイトルを汎用見出しより優先表示",
+      "🔍 長時間会議のファクトチェック持続性と出典表示を改善：検索予算上限を 45→90 に拡張、英語カードの出典フッターから中国語句読点・未訳見出しを排除し、重複タイトル接頭辞を整理",
+      "🛡️ 計測トランザクションの堅牢化＆クラウド ASR v2 連動：meeting-meter の再入可能トランザクションを統一し、クラウド ASR v2 の中国語簡体字化・自動切替と連携"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "a19974722975b2ba4ad576a916c58ca546a30b1bf14a12f045e5d193b4791a7b",
-  "size": 74560834,
-  "source_sha": "53d3620664e0d4ad4c10bc256f528cbb683864d6",
+  "sha256": "bbf562f352d982c3eb6cf16be55291a63187ea6bd5c12007c0b969c18ca7d21d",
+  "size": 74563851,
+  "source_sha": "c25fc30c782299259448df3ec75104b45ace0057",
   "feed_prefix": "runtime-v2/"
 }
