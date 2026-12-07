@@ -2,22 +2,22 @@
   "version": "0.11.46",
   "released": "2026-12-07",
   "zip": "Citeside-v0.11.46.zip",
-  "notes": "🌐 彻底根治英文/日文界面 Outputs 反复冒出中文「总结」：全链路本地化 review.js、meeting-minutes.js 与 i18n-dict 纪要标题，工作区 Outputs 优先展示真实会议标题并拦截通用节名占位\n🔍 40–60 分钟长会不断档核查与英文来源精修：事中联网搜索预算上限由 45 提升至 90（每 5 分钟动态+10），英文界面卡片脚注改用英文逗号与本地化来源名（杜绝中文顿号与未译标题渗漏），并去除已证实标题重复前缀与冗余引文\n🛡️ 云端并发安全同步加固：同步会议计量可重入事务修复（消除计费/退款外层事务冲突），并配合云端 ASR v2 动态中文热切火山与零依赖繁转简根治英文界面中文转写繁体问题",
+  "notes": "修复英文与日文界面中，侧栏产出与会议纪要偶发显示中文标题的问题\n提升长时间会议的实时查证上限，并优化英文卡片的来源显示与排版\n优化会议计费稳定性，改善多语言会议中的简体中文转写体验",
   "notes_i18n": {
     "zh": [
-      "🌐 彻底根治英文/日文界面 Outputs 反复冒出中文「总结」：全链路本地化 review.js、meeting-minutes.js 与 i18n-dict 纪要标题，工作区 Outputs 优先展示真实会议标题并拦截通用节名占位",
-      "🔍 40–60 分钟长会不断档核查与英文来源精修：事中联网搜索预算上限由 45 提升至 90（每 5 分钟动态+10），英文界面卡片脚注改用英文逗号与本地化来源名（杜绝中文顿号与未译标题渗漏），并去除已证实标题重复前缀与冗余引文",
-      "🛡️ 云端并发安全同步加固：同步会议计量可重入事务修复（消除计费/退款外层事务冲突），并配合云端 ASR v2 动态中文热切火山与零依赖繁转简根治英文界面中文转写繁体问题"
+      "修复英文与日文界面中，侧栏产出与会议纪要偶发显示中文标题的问题",
+      "提升长时间会议的实时查证上限，并优化英文卡片的来源显示与排版",
+      "优化会议计费稳定性，改善多语言会议中的简体中文转写体验"
     ],
     "en": [
-      "🌐 Eliminated recurring Chinese \"总结\" leaks in EN/JA Outputs & minutes: localized review.js, meeting-minutes.js, and i18n-dict headings end-to-end, prioritizing real meeting titles over generic section headings",
-      "🔍 Long-meeting live fact-check resilience & clean EN card footers: scaled session search budget cap from 45 to 90 (+10 per 5 min), replaced CJK commas & raw Chinese headlines in English card footers with localized source titles, and stripped redundant \"Confirmed:\" title prefixes",
-      "🛡️ Hardened metering reentrancy & paired cloud ASR v2 Chinese fix: aligned reentrant SQLite transaction handling in meeting-meter alongside cloud ASR v2 dynamic Deepgram→Volc Mandarin hot-handoff"
+      "Fixed Chinese titles occasionally appearing in English and Japanese Outputs and meeting notes",
+      "Expanded live fact-checking capacity for longer meetings and cleaned up English source footers",
+      "Improved meeting metering reliability and Simplified Chinese transcription in multilingual meetings"
     ],
     "ja": [
-      "🌐 英語・日本語 UI の Outputs に中国語「总结」が再発する根本原因を解消：review.js・meeting-minutes.js・辞書見出しを3言語完全対応し、実会議タイトルを汎用見出しより優先表示",
-      "🔍 長時間会議のファクトチェック持続性と出典表示を改善：検索予算上限を 45→90 に拡張、英語カードの出典フッターから中国語句読点・未訳見出しを排除し、重複タイトル接頭辞を整理",
-      "🛡️ 計測トランザクションの堅牢化＆クラウド ASR v2 連動：meeting-meter の再入可能トランザクションを統一し、クラウド ASR v2 の中国語簡体字化・自動切替と連携"
+      "英語・日本語 UI の Outputs や議事録に中国語見出しが混在する不具合を修正しました",
+      "長時間会議のリアルタイム検索上限を拡張し、英語カードの出典表示を整えました",
+      "会議計測の安定性を高め、多言語会議での簡体字中国語の文字起こし体験を改善しました"
     ]
   },
   "min_macos": 13,
