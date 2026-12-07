@@ -1,31 +1,31 @@
 {
-  "version": "0.11.44",
-  "released": "2026-12-06",
-  "zip": "Citeside-v0.11.44.zip",
-  "notes": "✨ 原生 macOS 质感与首页精修：升级透明通顶标题栏、两层冷紫冰青微光磨砂侧栏、研究报告默认展开与内联 Paused/Resume、左下角柔光衔接及 4px 悬停极细滚动条\n🎯 恢复 Fact Check 强对比大字纠错 UI：主窗与极简小窗统一「灰字删除线旧值 → 大字加粗正确值」，完整支持中/英/日千分位数字与箭头纠错句式\n🌐 全球多语种实时转写与双语展示：接入云端统一流式网关（中文/中英走火山，西/葡/法/德/日等海外多语种自动混说），升级全语种 ISO-639-1 判定实现「同语种 1 行 / 异语种 2 行」",
+  "version": "0.11.45",
+  "released": "2026-12-07",
+  "zip": "Citeside-v0.11.45.zip",
+  "notes": "🧠 Brain v4 双车道事中情报与跨语种来源体验升级：前置零 Token 噪声闸门 + 快核查/深参谋双车道，英文/中/日界面自动匹配来源标题与引文释义（保留原文可查）、修复 1 source 单复数与引号排版，已证实（confirmed）零增量卡片回归静默折叠抽屉\n🛡️ TLA+ 形式化数学验证与 15 项状态机加固：建立 5 套 Leslie Lamport TLA+ 模型并通过 TLC 全状态空间穷举（10,677 状态 / 0 违约 / 0 死锁），系统修复收尾落盘竞态、孤儿日志恢复、断路器游标、外发状态同步、续场笔记防丢、ASR v2 缓冲与原生小窗交接隐患\n✨ 三语智能标题与摘要稳定性修复：透传模型截断标记并升级思考模型标题预算彻底消除半截标题（如 Post-194）、打通英文/日文实时标题与动态翻译上限，并清除讨论摘要模板化尾缀",
   "notes_i18n": {
     "zh": [
-      "✨ 原生 macOS 质感与首页精修：升级透明通顶标题栏、两层冷紫冰青微光磨砂侧栏、研究报告默认展开与内联 Paused/Resume、左下角柔光衔接及 4px 悬停极细滚动条",
-      "🎯 恢复 Fact Check 强对比大字纠错 UI：主窗与极简小窗统一「灰字删除线旧值 → 大字加粗正确值」，完整支持中/英/日千分位数字与箭头纠错句式",
-      "🌐 全球多语种实时转写与双语展示：接入云端统一流式网关（中文/中英走火山，西/葡/法/德/日等海外多语种自动混说），升级全语种 ISO-639-1 判定实现「同语种 1 行 / 异语种 2 行」"
+      "🧠 Brain v4 双车道事中情报与跨语种来源体验升级：前置零 Token 噪声闸门 + 快核查/深参谋双车道，英文/中/日界面自动匹配来源标题与引文释义（保留原文可查）、修复 1 source 单复数与引号排版，已证实（confirmed）零增量卡片回归静默折叠抽屉",
+      "🛡️ TLA+ 形式化数学验证与 15 项状态机加固：建立 5 套 Leslie Lamport TLA+ 模型并通过 TLC 全状态空间穷举（10,677 状态 / 0 违约 / 0 死锁），系统修复收尾落盘竞态、孤儿日志恢复、断路器游标、外发状态同步、续场笔记防丢、ASR v2 缓冲与原生小窗交接隐患",
+      "✨ 三语智能标题与摘要稳定性修复：透传模型截断标记并升级思考模型标题预算彻底消除半截标题（如 Post-194）、打通英文/日文实时标题与动态翻译上限，并清除讨论摘要模板化尾缀"
     ],
     "en": [
-      "✨ Native macOS window chrome & Home polish: transparent full-bleed titlebar, 2-layer frosted luminous sidebar, default-expanded Research reports with inline Paused/Resume, seamless corner glow bridge, and 4px hover-only scrollbars",
-      "🎯 Restored high-impact Fact Check delta UI: unified strikethrough old value → bold large corrected value across Workspace & Lite, supporting EN/ZH/JA thousands-comma figures and arrow phrases",
-      "🌐 Global multilingual live transcription & bilingual captions: provider-agnostic cloud ASR v2 gateway (Volc for ZH/EN, Deepgram Nova-3 auto multilingual for ES/PT/FR/DE/JA) with full ISO-639-1 detection for strict 1-line same-language / 2-line bilingual display"
+      "🧠 Brain v4 Dual-Lane live intelligence & cross-language sources: 0-token noise gate + fast fact-check / deep strategist lanes, localized source titles & quote glosses (preserving verbatim original quotes), clean English source chips & '1 source' grammar, plus quiet disclosure folding for zero-delta confirmed checks",
+      "🛡️ Formal TLA+ mathematical verification & 15 state-machine fixes: 5 Leslie Lamport TLA+ specs exhaustively verified by TLC (10,677 states / 0 violations / 0 deadlocks), hardening session finalize durability, orphan recovery, circuit-breaker cursors, outbound send sync, continuation userNotes, ASR v2 flush, and native window handoff",
+      "✨ Reliable trilingual titles & summaries: propagates finishReason/outputTruncated across the Python bridge with thinking-safe budgets (eliminating mid-word truncations like 'Post-194'), live uiLang/Japanese title support, dynamic translation token caps, and boilerplate-free discussion summaries"
     ],
     "ja": [
-      "✨ macOS ネイティブ質感＆ホーム画面を刷新：透明タイトルバー、2層フロスト光彩サイドバー、研究レポートの初期展開とインライン Paused／Resume、角グローの自然な接続、4px ホバー極細スクロールバーに対応",
-      "🎯 Fact Check 強調比較 UI を復活：メイン画面・Lite 共通で「取り消し線の旧値 → 太字拡大の正しい値」を統一し、日・英・中の桁区切り数値や矢印表現に対応",
-      "🌐 多言語リアルタイム文字起こし＆バイリンガル表示：クラウド統合音声ゲートウェイ v2（中英は Volc、西・葡・仏・独・日などは自動多言語認識）と全言語 ISO-639-1 判定により、同言語 1 行／異言語 2 行を自動制御"
+      "🧠 Brain v4 デュアルレーン＆多言語ソース体験を強化：0トークン雑音ゲート＋高速ファクトチェック／深層参謀の2レーン化、日・英・中UIに合わせた出典タイトルと引用訳（原文併記）、低優先度の確認済みカード折りたたみに対応",
+      "🛡️ TLA+ 形式手法による数学的検証と15件の状態遷移バグ修正：5つの Leslie Lamport TLA+ 仕様を TLC で全状態探索（10,677状態／違反0／デッドロック0）し、終了永続化、孤児ログ復旧、サーキットブレーカー、送信同期、継続メモ保護、ASR v2、ネイティブ画面切替を堅牢化",
+      "✨ 3言語タイトル＆要約の安定性向上：出力途切れ検知と十分なトークン予算により途中切断（Post-194 等）を根絶、日本語18文字タイトル・動的翻訳上限・定型文除去に対応"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "aa4984c4186ed967b498646edb03777be8922da19a2428f9ea905219aa3152c1",
-  "size": 74479059,
-  "source_sha": "9fcee178124ea7db1429b48b63456f506f27dfda",
+  "sha256": "a19974722975b2ba4ad576a916c58ca546a30b1bf14a12f045e5d193b4791a7b",
+  "size": 74560834,
+  "source_sha": "53d3620664e0d4ad4c10bc256f528cbb683864d6",
   "feed_prefix": "runtime-v2/"
 }
