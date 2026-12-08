@@ -1,31 +1,34 @@
 {
-  "version": "0.11.46",
-  "released": "2026-12-07",
-  "zip": "Citeside-v0.11.46.zip",
-  "notes": "修复英文与日文界面中，侧栏产出与会议纪要偶发显示中文标题的问题\n提升长时间会议的实时查证上限，并优化英文卡片的来源显示与排版\n优化会议计费稳定性，改善多语言会议中的简体中文转写体验",
+  "version": "0.11.47",
+  "released": "2026-12-08",
+  "zip": "Citeside-v0.11.47.zip",
+  "notes": "修复继续录制时浮窗计时归零问题\n结束会议自动展开执行简报并优化窄屏布局\n小窗新增快速启动台与 60 秒引导预览\n修复跨会议记忆联动与三语更新说明",
   "notes_i18n": {
     "zh": [
-      "修复英文与日文界面中，侧栏产出与会议纪要偶发显示中文标题的问题",
-      "提升长时间会议的实时查证上限，并优化英文卡片的来源显示与排版",
-      "优化会议计费稳定性，改善多语言会议中的简体中文转写体验"
+      "修复继续录制时浮窗计时归零问题",
+      "结束会议自动展开执行简报并优化窄屏布局",
+      "小窗新增快速启动台与 60 秒引导预览",
+      "修复跨会议记忆联动与三语更新说明"
     ],
     "en": [
-      "Fixed Chinese titles occasionally appearing in English and Japanese Outputs and meeting notes",
-      "Expanded live fact-checking capacity for longer meetings and cleaned up English source footers",
-      "Improved meeting metering reliability and Simplified Chinese transcription in multilingual meetings"
+      "Fixed floating capsule timer resetting on Continue Recording",
+      "Auto-open Executive Brief on ended meetings & balanced narrow Home grid",
+      "Added Lite quick-start launchpad and inline 60-second preview",
+      "Restored cross-meeting memory hints and localized release notes"
     ],
     "ja": [
-      "英語・日本語 UI の Outputs や議事録に中国語見出しが混在する不具合を修正しました",
-      "長時間会議のリアルタイム検索上限を拡張し、英語カードの出典表示を整えました",
-      "会議計測の安定性を高め、多言語会議での簡体字中国語の文字起こし体験を改善しました"
+      "録音再開時にフロートタイマーが 00:00 に戻る不具合を修正",
+      "終了会議でエグゼクティブブリーフを自動表示し狭い画面を改善",
+      "ライト画面にクイック起動と 60 秒プレビューを追加",
+      "会議横断メモリ連携と日本語リリースノート表示を修正"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "bbf562f352d982c3eb6cf16be55291a63187ea6bd5c12007c0b969c18ca7d21d",
-  "size": 74563851,
-  "source_sha": "c25fc30c782299259448df3ec75104b45ace0057",
+  "sha256": "5d96498ab92ccd337005aa2dbfdd9dc34fae400f66826adcc0664fdc40866510",
+  "size": 74590208,
+  "source_sha": "d1f04ab3f7c22e97e35d91bc567bba5d77a84478",
   "feed_prefix": "runtime-v2/"
 }
