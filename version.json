@@ -1,33 +1,30 @@
 {
-  "version": "0.11.47",
+  "version": "0.11.48",
   "released": "2026-12-08",
-  "zip": "Citeside-v0.11.47.zip",
-  "notes": "修复继续录制时浮窗计时归零问题\n结束会议自动展开执行简报并优化窄屏布局\n小窗新增快速启动台与 60 秒引导预览\n修复跨会议记忆联动与三语更新说明",
+  "zip": "Citeside-v0.11.48.zip",
+  "notes": "会议实时卡片更准更稳，修复中英数字量级换算与时间区间误判\n极简小窗同步当前会议标题与简报输出，修复窄屏溢出与标签展示\n升级账户套餐横排对比、账单可读性与隐私说明体验",
   "notes_i18n": {
     "zh": [
-      "修复继续录制时浮窗计时归零问题",
-      "结束会议自动展开执行简报并优化窄屏布局",
-      "小窗新增快速启动台与 60 秒引导预览",
-      "修复跨会议记忆联动与三语更新说明"
+      "会议实时卡片更准更稳，修复中英数字量级换算与时间区间误判",
+      "极简小窗同步当前会议标题与简报输出，修复窄屏溢出与标签展示",
+      "升级账户套餐横排对比、账单可读性与隐私说明体验"
     ],
     "en": [
-      "Fixed floating capsule timer resetting on Continue Recording",
-      "Auto-open Executive Brief on ended meetings & balanced narrow Home grid",
-      "Added Lite quick-start launchpad and inline 60-second preview",
-      "Restored cross-meeting memory hints and localized release notes"
+      "Smarter, more accurate live meeting cards with cross-language unit & date-range safeguards",
+      "Crisp 420px mini window with synced titles, Executive Brief outputs, and zero layout overflow",
+      "Side-by-side Plans comparison, cleaner Billing history, and clearer Privacy documentation"
     ],
     "ja": [
-      "録音再開時にフロートタイマーが 00:00 に戻る不具合を修正",
-      "終了会議でエグゼクティブブリーフを自動表示し狭い画面を改善",
-      "ライト画面にクイック起動と 60 秒プレビューを追加",
-      "会議横断メモリ連携と日本語リリースノート表示を修正"
+      "リアルタイム会議カードの精度を強化し、単位換算や日付範囲の誤判定を防止",
+      "ミニウィンドウの会議タイトル・ブリーフ出力同期と420px表示崩れを修正",
+      "プラン横並び比較・請求履歴の見やすさ・プライバシー説明を改善"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "5d96498ab92ccd337005aa2dbfdd9dc34fae400f66826adcc0664fdc40866510",
-  "size": 74590208,
-  "source_sha": "d1f04ab3f7c22e97e35d91bc567bba5d77a84478"
+  "sha256": "1366a30f707f5340ada4cd3fee1b14cc46befd1cbeb204c3afc5b5f948d7899f",
+  "size": 74613925,
+  "source_sha": "387b338f037637d68aa41ed5d583d007ae4050ae"
 }
