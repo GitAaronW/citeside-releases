@@ -1,31 +1,31 @@
 {
-  "version": "0.11.48",
-  "released": "2026-12-08",
-  "zip": "Citeside-v0.11.48.zip",
-  "notes": "会议实时卡片更准更稳，修复中英数字量级换算与时间区间误判\n极简小窗同步当前会议标题与简报输出，修复窄屏溢出与标签展示\n升级账户套餐横排对比、账单可读性与隐私说明体验",
+  "version": "0.11.49",
+  "released": "2026-12-09",
+  "zip": "Citeside-v0.11.49.zip",
+  "notes": "大幅提升事中事实核查准确率，杜绝区间数字与单位误报\n新增跨语种黑话与缩写秒懂卡，会中一键贴图实时核对\n全新极简小窗三页签、设置分层图标与双语对照纪要分享",
   "notes_i18n": {
     "zh": [
-      "会议实时卡片更准更稳，修复中英数字量级换算与时间区间误判",
-      "极简小窗同步当前会议标题与简报输出，修复窄屏溢出与标签展示",
-      "升级账户套餐横排对比、账单可读性与隐私说明体验"
+      "大幅提升事中事实核查准确率，杜绝区间数字与单位误报",
+      "新增跨语种黑话与缩写秒懂卡，会中一键贴图实时核对",
+      "全新极简小窗三页签、设置分层图标与双语对照纪要分享"
     ],
     "en": [
-      "Smarter, more accurate live meeting cards with cross-language unit & date-range safeguards",
-      "Crisp 420px mini window with synced titles, Executive Brief outputs, and zero layout overflow",
-      "Side-by-side Plans comparison, cleaner Billing history, and clearer Privacy documentation"
+      "Sharper live fact-checking with zero qualifier or unit false corrections",
+      "Instant jargon explainers in bilingual meetings & live slide/PDF checks",
+      "Redesigned 3-sheet Lite window, grouped Settings, Windows support & bilingual share"
     ],
     "ja": [
-      "リアルタイム会議カードの精度を強化し、単位換算や日付範囲の誤判定を防止",
-      "ミニウィンドウの会議タイトル・ブリーフ出力同期と420px表示崩れを修正",
-      "プラン横並び比較・請求履歴の見やすさ・プライバシー説明を改善"
+      "リアルタイム事実確認の精度を大幅向上、概数・単位の誤訂正を解消",
+      "バイリンガル会議向けの専門用語・略語解説カードと資料照合を追加",
+      "ミニ画面3タブ刷新、設定アイコン整理、Windows対応とバイリンガル共有"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "1366a30f707f5340ada4cd3fee1b14cc46befd1cbeb204c3afc5b5f948d7899f",
-  "size": 74613925,
-  "source_sha": "387b338f037637d68aa41ed5d583d007ae4050ae",
+  "sha256": "852642d1df7e59673c9361f6e6efe853fc2a782ef0d68820fb549e2d981815b4",
+  "size": 74673504,
+  "source_sha": "bd56ee845247490c05932b27bb22b1f1eb99eb78",
   "feed_prefix": "runtime-v2/"
 }
