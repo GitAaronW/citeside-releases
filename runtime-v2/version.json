@@ -1,31 +1,31 @@
 {
-  "version": "0.11.49",
+  "version": "0.11.50",
   "released": "2026-12-09",
-  "zip": "Citeside-v0.11.49.zip",
-  "notes": "大幅提升事中事实核查准确率，杜绝区间数字与单位误报\n新增跨语种黑话与缩写秒懂卡，会中一键贴图实时核对\n全新极简小窗三页签、设置分层图标与双语对照纪要分享",
+  "zip": "Citeside-v0.11.50.zip",
+  "notes": "主页去框降噪，新增本机隐私锁与无底色数字计数\n简报拆除盒中盒，核查卡片划掉误词放大正解\n会中顶栏合并为暂停/附件/结束，小窗更轻更干净",
   "notes_i18n": {
     "zh": [
-      "大幅提升事中事实核查准确率，杜绝区间数字与单位误报",
-      "新增跨语种黑话与缩写秒懂卡，会中一键贴图实时核对",
-      "全新极简小窗三页签、设置分层图标与双语对照纪要分享"
+      "主页去框降噪，新增本机隐私锁与无底色数字计数",
+      "简报拆除盒中盒，核查卡片划掉误词放大正解",
+      "会中顶栏合并为暂停/附件/结束，小窗更轻更干净"
     ],
     "en": [
-      "Sharper live fact-checking with zero qualifier or unit false corrections",
-      "Instant jargon explainers in bilingual meetings & live slide/PDF checks",
-      "Redesigned 3-sheet Lite window, grouped Settings, Windows support & bilingual share"
+      "Frameless Home lists with inline on-device privacy lock and clean card counts",
+      "Single-column Executive Brief and bold strikethrough Fact Check corrections",
+      "Streamlined Pause / Attach / End workspace controls and calmer Lite mini window"
     ],
     "ja": [
-      "リアルタイム事実確認の精度を大幅向上、概数・単位の誤訂正を解消",
-      "バイリンガル会議向けの専門用語・略語解説カードと資料照合を追加",
-      "ミニ画面3タブ刷新、設定アイコン整理、Windows対応とバイリンガル共有"
+      "ホーム画面を枠なしに刷新し、端末内プライバシー表示と数字表示を整理",
+      "ブリーフを単一カラム化し、事実確認カードの取り消し線比較を見やすく改善",
+      "会議トップバーを一時停止・添付・終了に集約し、ミニ画面をすっきり刷新"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "sha256": "852642d1df7e59673c9361f6e6efe853fc2a782ef0d68820fb549e2d981815b4",
-  "size": 74673504,
-  "source_sha": "bd56ee845247490c05932b27bb22b1f1eb99eb78",
+  "sha256": "07ec44ee93563eca2d2958e8e3962f9d07405bbe697552855eaf7e7dbfb9c187",
+  "size": 74688816,
+  "source_sha": "4dcde0dd0de068718c1c0b29fa3a982b0f59d964",
   "feed_prefix": "runtime-v2/"
 }
