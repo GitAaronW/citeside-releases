@@ -25,12 +25,13 @@
   "channel": "stable",
   "recording_acceptance": "passed",
   "source_sha": "0188bb7dd84558e0e65b181a61d2c210175a20fc",
-  "sha256": "b1e4d13b167940b8d734df595bfed9e07cffa6a2710d9947325c6b8d407ce82f",
-  "size": 103811061,
+  "sha256": "f5d4f02486a803fd7caaa4c96396fc1e42d0f24bd2da90fd3a293d9c883d527d",
+  "size": 28453926,
   "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.51/Citeside-v0.11.51.zip",
   "dmg": "Citeside-v0.11.51.dmg",
   "dmg_sha256": "6754492a2aee0963a278ba7f741d6d0200288d03c6649366f8e64a1c45c859c7",
   "dmg_size": 282993961,
   "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.51/Citeside-v0.11.51.dmg",
-  "notarization_id": "b4bb9b54-b7f7-4862-b4d0-ce15d5d1125a"
+  "notarization_id": "b4bb9b54-b7f7-4862-b4d0-ce15d5d1125a",
+  "feed_prefix": "runtime-v2/"
 }
