@@ -1,37 +1,37 @@
 {
-  "version": "0.11.51",
+  "version": "0.11.52",
   "released": "2026-12-09",
-  "zip": "Citeside-v0.11.51.zip",
-  "notes": "会后简报与 Outputs 全面去框降噪 50%，保留清晰语义色彩并修复已结束顶栏冲突\n会中右侧 Outputs 直接可写我的笔记并自动保存，结会一键融入简报\n极简小图标核实条与 0 高优自动露卡，新增同句主谓绑定与静默卡零疲劳护栏",
+  "zip": "Citeside-v0.11.52.zip",
+  "notes": "全面重构会议顶栏与小窗控制条，统一简洁尺寸、消除重复按钮与窄窗裁剪\n优化无麦克风提醒、紧凑核实卡片与会后简报排版，修复深色设置与细滚动条\n补全设置页默认 AI 选项、双语转写开关，以及各菜单按 Esc 安全关闭体验",
   "notes_i18n": {
     "zh": [
-      "会后简报与 Outputs 全面去框降噪 50%，保留清晰语义色彩并修复已结束顶栏冲突",
-      "会中右侧 Outputs 直接可写我的笔记并自动保存，结会一键融入简报",
-      "极简小图标核实条与 0 高优自动露卡，新增同句主谓绑定与静默卡零疲劳护栏"
+      "全面重构会议顶栏与小窗控制条，统一简洁尺寸、消除重复按钮与窄窗裁剪",
+      "优化无麦克风提醒、紧凑核实卡片与会后简报排版，修复深色设置与细滚动条",
+      "补全设置页默认 AI 选项、双语转写开关，以及各菜单按 Esc 安全关闭体验"
     ],
     "en": [
-      "Frameless Executive Brief with 50% less visual chrome, calibrated semantic color, and clean Ended topbar",
-      "Live writable My Notes right inside Outputs with local autosave, auto-blended into your post-meeting brief",
-      "Icon-first verified rail with zero-interrupt auto-surfacing, plus same-sentence fact-check binding and quiet fatigue protection"
+      "Redesigned the meeting top bar and Lite controls with unified sizing and zero duplicate buttons or clipping",
+      "Refined no-microphone cues, compact verified cards, and brief formatting with cleaner dark surfaces and slim scrollbars",
+      "Fixed the Default AI selector, bilingual transcript switch, and safe Escape dismissal across all menus"
     ],
     "ja": [
-      "会議後ブリーフと Outputs の枠を50%削減し、整理された配色と終了時トップバーを改善",
-      "会議中も Outputs 上部でマイメモを直接入力・自動保存し、終了後の要約へ反映",
-      "アイコン主体の確認済みバーと0件時自動表示を追加し、同一文主述バインディングで誤訂正を防止"
+      "会議トップバーと小窓コントロールを統一サイズで刷新し、重複ボタンや狭い幅での切れを解消",
+      "マイク未検出表示、確認済みカード、会議後ブリーフとダーク設定画面の視認性とスクロールを改善",
+      "デフォルトAI選択、バイリンガル文字起こしスイッチ、各メニューのEsc閉じる動作を修正"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "0188bb7dd84558e0e65b181a61d2c210175a20fc",
-  "sha256": "f5d4f02486a803fd7caaa4c96396fc1e42d0f24bd2da90fd3a293d9c883d527d",
-  "size": 28453926,
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.51/Citeside-v0.11.51.zip",
-  "dmg": "Citeside-v0.11.51.dmg",
-  "dmg_sha256": "6754492a2aee0963a278ba7f741d6d0200288d03c6649366f8e64a1c45c859c7",
-  "dmg_size": 282993961,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.51/Citeside-v0.11.51.dmg",
-  "notarization_id": "b4bb9b54-b7f7-4862-b4d0-ce15d5d1125a",
+  "source_sha": "36befcc0fbc36a1d86441ecbeff80e6d15029e3c",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.52/Citeside-v0.11.52.zip",
+  "dmg": "Citeside-v0.11.52.dmg",
+  "dmg_sha256": "c9efcf1d7c97808c56f9d3ab66f0ee2c6763ac9e8cd0f66eb9f45e709ab8f992",
+  "dmg_size": 231937006,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.52/Citeside-v0.11.52.dmg",
+  "notarization_id": "91d90f3e-d884-4282-932a-5852c28c2582",
+  "sha256": "6f928f32ca595caa13381051ff71a5155d1f43d022eb7874a1b8e2ca5f97221d",
+  "size": 46848789,
   "feed_prefix": "runtime-v2/"
 }
