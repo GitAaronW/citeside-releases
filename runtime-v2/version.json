@@ -1,37 +1,37 @@
 {
-  "version": "0.11.56",
+  "version": "0.11.57",
   "released": "2026-12-10",
-  "zip": "Citeside-v0.11.56.zip",
-  "notes": "顶栏录音控制合并为统一胶囊，消除多颗孤立按钮与多余边框\n右侧会中「我的笔记」去框融入暖纸底色，直观写即所得；卡片收敛紧凑排版与扁平语义徽章\n主动核查剥离套话前缀并清理无效查证状态，提升权威财经信源权重",
+  "zip": "Citeside-v0.11.57.zip",
+  "notes": "三栏纸面与色彩统一：左侧转写与中间画布采用静谧 #F6F6F4 / #111111 去除紫色斜向背景，右侧 Notes 与卡片采用纯白 #FFFFFF / #1A1A1A\n右侧实时 Notes 隐藏重复副标题、虚线底栏与缩放手柄，全高无框直写；主动卡片统一 16px 圆角与轻阴影\n顶栏胶囊精简为 7px 呼吸灯与纯图标 Pause/Attach，卡片徽章去紫底、来源直接展示域名并置底 Happening now",
   "notes_i18n": {
     "zh": [
-      "顶栏录音控制合并为统一胶囊，消除多颗孤立按钮与多余边框",
-      "右侧会中「我的笔记」去框融入暖纸底色，直观写即所得；卡片收敛紧凑排版与扁平语义徽章",
-      "主动核查剥离套话前缀并清理无效查证状态，提升权威财经信源权重"
+      "三栏纸面与色彩统一：左侧转写与中间画布采用静谧 #F6F6F4 / #111111 去除紫色斜向背景，右侧 Notes 与卡片采用纯白 #FFFFFF / #1A1A1A",
+      "右侧实时 Notes 隐藏重复副标题、虚线底栏与缩放手柄，全高无框直写；主动卡片统一 16px 圆角与轻阴影",
+      "顶栏胶囊精简为 7px 呼吸灯与纯图标 Pause/Attach，卡片徽章去紫底、来源直接展示域名并置底 Happening now"
     ],
     "en": [
-      "Unify recording controls into a single left-anchored topbar capsule",
-      "Make live Notes frameless on warm paper and refine compact proactive card hierarchy with flat semantic badges",
-      "Strip boilerplate verification preambles, clear terminal checking ledger states, and boost major financial wire sources"
+      "Unify workspace paper surfaces: calm #F6F6F4 / #111111 transcript and feed canvas with zero purple gradient wash, and crisp #FFFFFF / #1A1A1A Notes & cards",
+      "Clean right-pane live Notes by hiding duplicate sub-header, dashed footer, and resize grip; unify proactive cards to 16px radius and subtle shadow",
+      "Refine topbar capsule with a 7px status dot and icon-only Pause/Attach, flatten semantic badges without pill boxes, show clean source domains, and anchor Happening now below cards"
     ],
     "ja": [
-      "上部ツールバーの録音操作を1つの左寄せカプセルに統合",
-      "会議中「マイノート」を枠なしの温かな紙面に刷新し、カードの余白とフラットなバッジ視認性を向上",
-      "プロアクティブ検証の前置き定型文を除去し、検証中ステータスの残留防止と主要金融メディアの重み付けを強化"
+      "3ペインの配色と紙面を統一：文字起こし・中央フィードの紫グラデーションを廃し落ち着いた #F6F6F4 / #111111 に、右ペイン Notes とカードを純白 #FFFFFF / #1A1A1A に刷新",
+      "会議中 Notes の重複サブヘッダー・破線フッター・リサイズつまみを非表示にし、プロアクティブカードを 16px 角丸と軽影に統一",
+      "上部カプセルを 7px ドット＋アイコンのみの Pause/Attach に簡素化し、バッジ背景の紫ボックス削除・出典ドメイン表示・Happening now の下部配置を実装"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "6003b6c34a9873625fd8f0259bf6c41a60a0758f",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.56/Citeside-v0.11.56.zip",
-  "dmg": "Citeside-v0.11.56.dmg",
-  "dmg_sha256": "f80f02916cf0e5571ebffc1a98c241b31b190c88f59efbabca11f8099e556c74",
-  "dmg_size": 232148639,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.56/Citeside-v0.11.56.dmg",
-  "notarization_id": "dc73df15-d162-443b-bd44-5e5879b596f3",
-  "sha256": "88b320db51ea753a271c7e197ec35f628714b5d9eec326019e46ae0dd6087df9",
-  "size": 47153372,
+  "source_sha": "4112ccd0dccbe2a998538da86908ce5efa9e87d6",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.57/Citeside-v0.11.57.zip",
+  "dmg": "Citeside-v0.11.57.dmg",
+  "dmg_sha256": "cdc4bff9cf9aed4f767a58a2e08403ec21de8f2f5135008bd4f2c8e004851f15",
+  "dmg_size": 232209325,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.57/Citeside-v0.11.57.dmg",
+  "notarization_id": "99bce155-89f5-408e-8e62-bb2ecc56a232",
+  "sha256": "e048a06b96e283c9b6294df69a9b8a91ff26d997f48b343e11d33d616026a669",
+  "size": 47154731,
   "feed_prefix": "runtime-v2/"
 }
