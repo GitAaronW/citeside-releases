@@ -1,37 +1,37 @@
 {
-  "version": "0.11.54",
+  "version": "0.11.55",
   "released": "2026-12-10",
-  "zip": "Citeside-v0.11.54.zip",
-  "notes": "修复桌面端会员套餐与地域定价预览接口的浏览器跨域问题，改为本地服务端代理并兼容云端平滑升级\n消除非原生浏览器打开设置页时按钮状态探测产生的 409 控制台噪音\n新增常驻实机全量应用冒烟测试套件（覆盖主窗口、小窗、设置全页签、分享脱敏预览与零跨域校验）",
+  "zip": "Citeside-v0.11.55.zip",
+  "notes": "升级主动智能防零卡四重机制（分阶段对冲检索、CJK 语义兜底、2 次误杀熔断自愈与无饥饿唤醒看门狗）\n重构工作台三栏状态机、左对齐顶栏与会中静谧「我的笔记」流（结会后自动呈现完整执行简报）\n打磨 Granola 风格悬浮对话浮层与 32px 紧凑状态条，支持点击外部与 Esc 秒级收起并优化 + 附件菜单交互",
   "notes_i18n": {
     "zh": [
-      "修复桌面端会员套餐与地域定价预览接口的浏览器跨域问题，改为本地服务端代理并兼容云端平滑升级",
-      "消除非原生浏览器打开设置页时按钮状态探测产生的 409 控制台噪音",
-      "新增常驻实机全量应用冒烟测试套件（覆盖主窗口、小窗、设置全页签、分享脱敏预览与零跨域校验）"
+      "升级主动智能防零卡四重机制（分阶段对冲检索、CJK 语义兜底、2 次误杀熔断自愈与无饥饿唤醒看门狗）",
+      "重构工作台三栏状态机、左对齐顶栏与会中静谧「我的笔记」流（结会后自动呈现完整执行简报）",
+      "打磨 Granola 风格悬浮对话浮层与 32px 紧凑状态条，支持点击外部与 Esc 秒级收起并优化 + 附件菜单交互"
     ],
     "en": [
-      "Fix browser CORS errors on desktop payment catalog & geo pricing preview via local server proxy with graceful cloud fallback",
-      "Eliminate spurious 409 trigger-status console noise when opening Settings outside the native desktop shell",
-      "Add permanent live-binary full-app E2E smoke suite covering Main & Lite windows, all Settings tabs, share privacy preview, and zero-CORS checks"
+      "Upgrade proactive anti-zero-card engine with staged evidence hedging, CJK semantic fallback, 2-drop circuit-breaker self-healing, and starvation watchdog",
+      "Refactor workspace 3-pane layout FSM, left-anchored topbar, and calm live Notes flow (deferring Executive Brief until meeting end)",
+      "Polish Granola-style floating chat sheet and ~32px status bar with instant outside-click / Esc folding and clean + attach menu interaction"
     ],
     "ja": [
-      "デスクトップ課金カタログおよび地域別価格プレビューのブラウザ CORS エラーをローカルサーバープロキシ経由に修正（クラウド段階移行に完全対応）",
-      "非ネイティブブラウザで設定画面を開いた際の不要な 409 コンソールエラーを解消",
-      "実機ライブアプリ向けの常設 E2E スモークテスト（メイン画面・Lite 画面・全設定タブ・共有プライバシープレビュー・CORS ゼロ検証）を追加"
+      "プロアクティブカードのゼロ生成を防ぐ4重機構（段階的ヘッジ検索・CJK意味フォールバック・2回連続誤抑制での自動復旧・枯渇ウォッチドッグ）を強化",
+      "ワークスペースの3ペイン状態機械・左寄せトップバー・会議中の静かな「メモ」入力（終了後に完全ブリーフ表示）を刷新",
+      "Granola風のフローティングチャットシートと32pxステータスバーを洗練し、外側クリックやEscでの即時折りたたみと＋メニュー操作を改善"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "da795a10b98c9eff08d19254f3a6771c7351cdaa",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.54/Citeside-v0.11.54.zip",
-  "dmg": "Citeside-v0.11.54.dmg",
-  "dmg_sha256": "9504a6c6ec1f183cace352532719aaa059709f15cd045f4b3e40cf5a82768bc7",
-  "dmg_size": 232145059,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.54/Citeside-v0.11.54.dmg",
-  "notarization_id": "150df38e-f0dd-487c-a3c6-4b50d407a6e9",
-  "sha256": "a0e013ca48e606fd4bcbc8be5e3e0dba67ab1bb3af073ddb5a0a794bedae9350",
-  "size": 47122309,
+  "source_sha": "eb582fce6cb80f35e615c2d73ba3c615478e5e3b",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.55/Citeside-v0.11.55.zip",
+  "dmg": "Citeside-v0.11.55.dmg",
+  "dmg_sha256": "d9680c16636885983ec68046e4f093679a718f98c57c1102a05559434abf93fd",
+  "dmg_size": 232157834,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.55/Citeside-v0.11.55.dmg",
+  "notarization_id": "7f71266f-582c-4284-87b6-60393fd169ae",
+  "sha256": "ce19bbff2ecec1d3ce75d473434256d17f26b32e898ea3af8c063b7f8632c57c",
+  "size": 47145563,
   "feed_prefix": "runtime-v2/"
 }
