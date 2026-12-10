@@ -1,37 +1,37 @@
 {
-  "version": "0.11.55",
+  "version": "0.11.56",
   "released": "2026-12-10",
-  "zip": "Citeside-v0.11.55.zip",
-  "notes": "升级主动智能防零卡四重机制（分阶段对冲检索、CJK 语义兜底、2 次误杀熔断自愈与无饥饿唤醒看门狗）\n重构工作台三栏状态机、左对齐顶栏与会中静谧「我的笔记」流（结会后自动呈现完整执行简报）\n打磨 Granola 风格悬浮对话浮层与 32px 紧凑状态条，支持点击外部与 Esc 秒级收起并优化 + 附件菜单交互",
+  "zip": "Citeside-v0.11.56.zip",
+  "notes": "顶栏录音控制合并为统一胶囊，消除多颗孤立按钮与多余边框\n右侧会中「我的笔记」去框融入暖纸底色，直观写即所得；卡片收敛紧凑排版与扁平语义徽章\n主动核查剥离套话前缀并清理无效查证状态，提升权威财经信源权重",
   "notes_i18n": {
     "zh": [
-      "升级主动智能防零卡四重机制（分阶段对冲检索、CJK 语义兜底、2 次误杀熔断自愈与无饥饿唤醒看门狗）",
-      "重构工作台三栏状态机、左对齐顶栏与会中静谧「我的笔记」流（结会后自动呈现完整执行简报）",
-      "打磨 Granola 风格悬浮对话浮层与 32px 紧凑状态条，支持点击外部与 Esc 秒级收起并优化 + 附件菜单交互"
+      "顶栏录音控制合并为统一胶囊，消除多颗孤立按钮与多余边框",
+      "右侧会中「我的笔记」去框融入暖纸底色，直观写即所得；卡片收敛紧凑排版与扁平语义徽章",
+      "主动核查剥离套话前缀并清理无效查证状态，提升权威财经信源权重"
     ],
     "en": [
-      "Upgrade proactive anti-zero-card engine with staged evidence hedging, CJK semantic fallback, 2-drop circuit-breaker self-healing, and starvation watchdog",
-      "Refactor workspace 3-pane layout FSM, left-anchored topbar, and calm live Notes flow (deferring Executive Brief until meeting end)",
-      "Polish Granola-style floating chat sheet and ~32px status bar with instant outside-click / Esc folding and clean + attach menu interaction"
+      "Unify recording controls into a single left-anchored topbar capsule",
+      "Make live Notes frameless on warm paper and refine compact proactive card hierarchy with flat semantic badges",
+      "Strip boilerplate verification preambles, clear terminal checking ledger states, and boost major financial wire sources"
     ],
     "ja": [
-      "プロアクティブカードのゼロ生成を防ぐ4重機構（段階的ヘッジ検索・CJK意味フォールバック・2回連続誤抑制での自動復旧・枯渇ウォッチドッグ）を強化",
-      "ワークスペースの3ペイン状態機械・左寄せトップバー・会議中の静かな「メモ」入力（終了後に完全ブリーフ表示）を刷新",
-      "Granola風のフローティングチャットシートと32pxステータスバーを洗練し、外側クリックやEscでの即時折りたたみと＋メニュー操作を改善"
+      "上部ツールバーの録音操作を1つの左寄せカプセルに統合",
+      "会議中「マイノート」を枠なしの温かな紙面に刷新し、カードの余白とフラットなバッジ視認性を向上",
+      "プロアクティブ検証の前置き定型文を除去し、検証中ステータスの残留防止と主要金融メディアの重み付けを強化"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "eb582fce6cb80f35e615c2d73ba3c615478e5e3b",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.55/Citeside-v0.11.55.zip",
-  "dmg": "Citeside-v0.11.55.dmg",
-  "dmg_sha256": "d9680c16636885983ec68046e4f093679a718f98c57c1102a05559434abf93fd",
-  "dmg_size": 232157834,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.55/Citeside-v0.11.55.dmg",
-  "notarization_id": "7f71266f-582c-4284-87b6-60393fd169ae",
-  "sha256": "ce19bbff2ecec1d3ce75d473434256d17f26b32e898ea3af8c063b7f8632c57c",
-  "size": 47145563,
+  "source_sha": "6003b6c34a9873625fd8f0259bf6c41a60a0758f",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.56/Citeside-v0.11.56.zip",
+  "dmg": "Citeside-v0.11.56.dmg",
+  "dmg_sha256": "f80f02916cf0e5571ebffc1a98c241b31b190c88f59efbabca11f8099e556c74",
+  "dmg_size": 232148639,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.56/Citeside-v0.11.56.dmg",
+  "notarization_id": "dc73df15-d162-443b-bd44-5e5879b596f3",
+  "sha256": "88b320db51ea753a271c7e197ec35f628714b5d9eec326019e46ae0dd6087df9",
+  "size": 47153372,
   "feed_prefix": "runtime-v2/"
 }
