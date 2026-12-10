@@ -1,37 +1,40 @@
 {
-  "version": "0.11.52",
-  "released": "2026-12-09",
-  "zip": "Citeside-v0.11.52.zip",
-  "notes": "全面重构会议顶栏与小窗控制条，统一简洁尺寸、消除重复按钮与窄窗裁剪\n优化无麦克风提醒、紧凑核实卡片与会后简报排版，修复深色设置与细滚动条\n补全设置页默认 AI 选项、双语转写开关，以及各菜单按 Esc 安全关闭体验",
+  "version": "0.11.53",
+  "released": "2026-12-10",
+  "zip": "Citeside-v0.11.53.zip",
+  "notes": "主动智能升级至 v3：前置意图门控与零幻觉事实核查引擎，结合多源权威证据并发检索、实体记忆索引与按需策略分析\n跨语种黑话卡全面升级：支持语码混用自动检测、独立术语通道、别名合并、常见词过滤与一键「已懂」降噪\n双语纪要分享页生产级加固：SQLite 持久化存储、中日英字体严格隔离、隐私安全预览卡片、超限优雅截断与归因追踪\n账单与合规基建升级：支持年付/买断/加油包、拒付处理、属地定价预览、App Store 合规隐藏、自定义词库实时热词与零机器人知情同意模板",
   "notes_i18n": {
     "zh": [
-      "全面重构会议顶栏与小窗控制条，统一简洁尺寸、消除重复按钮与窄窗裁剪",
-      "优化无麦克风提醒、紧凑核实卡片与会后简报排版，修复深色设置与细滚动条",
-      "补全设置页默认 AI 选项、双语转写开关，以及各菜单按 Esc 安全关闭体验"
+      "主动智能升级至 v3：前置意图门控与零幻觉事实核查引擎，结合多源权威证据并发检索、实体记忆索引与按需策略分析",
+      "跨语种黑话卡全面升级：支持语码混用自动检测、独立术语通道、别名合并、常见词过滤与一键「已懂」降噪",
+      "双语纪要分享页生产级加固：SQLite 持久化存储、中日英字体严格隔离、隐私安全预览卡片、超限优雅截断与归因追踪",
+      "账单与合规基建升级：支持年付/买断/加油包、拒付处理、属地定价预览、App Store 合规隐藏、自定义词库实时热词与零机器人知情同意模板"
     ],
     "en": [
-      "Redesigned the meeting top bar and Lite controls with unified sizing and zero duplicate buttons or clipping",
-      "Refined no-microphone cues, compact verified cards, and brief formatting with cleaner dark surfaces and slim scrollbars",
-      "Fixed the Default AI selector, bilingual transcript switch, and safe Escape dismissal across all menus"
+      "Proactive Intelligence v3: Decision pre-gate and zero-generation fact-check NLI with claim ledger, parallel authority-ranked evidence, entity-indexed memory, and on-demand Strategist",
+      "ESL term_explain upgrades: code-switching auto-detection, dedicated terms channel, alias/multi-term merging, common-word blocklist, and one-click \"Got it\" dismissal",
+      "Bilingual Share Page hardening: SQLite persistence, JA/ZH/EN glyph isolation, privacy-safe OG previews, graceful >256KB truncation, pre-upload sanitization preview, and share attribution",
+      "Billing & compliance foundation: annual/one-time/top-up SKUs, chargeback handling, geo-aware pricing preview, MAS 3.1.1 gating, custom glossary Nova-3 keyterm boosting, and zero-bot consent templates"
     ],
     "ja": [
-      "会議トップバーと小窓コントロールを統一サイズで刷新し、重複ボタンや狭い幅での切れを解消",
-      "マイク未検出表示、確認済みカード、会議後ブリーフとダーク設定画面の視認性とスクロールを改善",
-      "デフォルトAI選択、バイリンガル文字起こしスイッチ、各メニューのEsc閉じる動作を修正"
+      "先行インテリジェンス v3：事前判定ゲートとゼロ生成ファクトチェック NLI、主張台帳、権威順の並列根拠検索、エンティティ記憶、オンデマンド戦略分析を導入",
+      "専門用語解説を強化：コードスイッチング自動検出、独立用語チャネル、別名・複合語統合、一般語ブロックリスト、ワンクリック「理解済み」を追加",
+      "バイリンガル議事録共有ページを本番強化：SQLite 永続化、日英中の字形分離、プライバシー保護 OG カード、256KB 超の安全な省略表示、アップロード前プレビューと流入計測",
+      "課金・コンプライアンス基盤を刷新：年額/買い切り/追加パック対応、チャージバック処理、地域別価格プレビュー、MAS 3.1.1 準拠、カスタム用語集による Nova-3 精度向上、ゼロボット同意テンプレート"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "36befcc0fbc36a1d86441ecbeff80e6d15029e3c",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.52/Citeside-v0.11.52.zip",
-  "dmg": "Citeside-v0.11.52.dmg",
-  "dmg_sha256": "c9efcf1d7c97808c56f9d3ab66f0ee2c6763ac9e8cd0f66eb9f45e709ab8f992",
-  "dmg_size": 231937006,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.52/Citeside-v0.11.52.dmg",
-  "notarization_id": "91d90f3e-d884-4282-932a-5852c28c2582",
-  "sha256": "6f928f32ca595caa13381051ff71a5155d1f43d022eb7874a1b8e2ca5f97221d",
-  "size": 46848789,
+  "source_sha": "61b0d407b1a3f2b00fd810f44f3750a39d5dc961",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.53/Citeside-v0.11.53.zip",
+  "dmg": "Citeside-v0.11.53.dmg",
+  "dmg_sha256": "82f836ab0f1ba96d8bb6183b262684cda2813d1442123c6d10d6b708735510a5",
+  "dmg_size": 232144488,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.53/Citeside-v0.11.53.dmg",
+  "notarization_id": "192e47cc-a8f6-47cb-9351-d812d022cd59",
+  "sha256": "11d202a3ad18db5c768a62e23cbc95034211916dee920213ef7e7f4c37fcf597",
+  "size": 47113602,
   "feed_prefix": "runtime-v2/"
 }
