@@ -1,39 +1,36 @@
 {
-  "version": "0.11.53",
+  "version": "0.11.54",
   "released": "2026-12-10",
-  "zip": "Citeside-v0.11.53.zip",
-  "notes": "主动智能升级至 v3：前置意图门控与零幻觉事实核查引擎，结合多源权威证据并发检索、实体记忆索引与按需策略分析\n跨语种黑话卡全面升级：支持语码混用自动检测、独立术语通道、别名合并、常见词过滤与一键「已懂」降噪\n双语纪要分享页生产级加固：SQLite 持久化存储、中日英字体严格隔离、隐私安全预览卡片、超限优雅截断与归因追踪\n账单与合规基建升级：支持年付/买断/加油包、拒付处理、属地定价预览、App Store 合规隐藏、自定义词库实时热词与零机器人知情同意模板",
+  "zip": "Citeside-v0.11.54.zip",
+  "notes": "修复桌面端会员套餐与地域定价预览接口的浏览器跨域问题，改为本地服务端代理并兼容云端平滑升级\n消除非原生浏览器打开设置页时按钮状态探测产生的 409 控制台噪音\n新增常驻实机全量应用冒烟测试套件（覆盖主窗口、小窗、设置全页签、分享脱敏预览与零跨域校验）",
   "notes_i18n": {
     "zh": [
-      "主动智能升级至 v3：前置意图门控与零幻觉事实核查引擎，结合多源权威证据并发检索、实体记忆索引与按需策略分析",
-      "跨语种黑话卡全面升级：支持语码混用自动检测、独立术语通道、别名合并、常见词过滤与一键「已懂」降噪",
-      "双语纪要分享页生产级加固：SQLite 持久化存储、中日英字体严格隔离、隐私安全预览卡片、超限优雅截断与归因追踪",
-      "账单与合规基建升级：支持年付/买断/加油包、拒付处理、属地定价预览、App Store 合规隐藏、自定义词库实时热词与零机器人知情同意模板"
+      "修复桌面端会员套餐与地域定价预览接口的浏览器跨域问题，改为本地服务端代理并兼容云端平滑升级",
+      "消除非原生浏览器打开设置页时按钮状态探测产生的 409 控制台噪音",
+      "新增常驻实机全量应用冒烟测试套件（覆盖主窗口、小窗、设置全页签、分享脱敏预览与零跨域校验）"
     ],
     "en": [
-      "Proactive Intelligence v3: Decision pre-gate and zero-generation fact-check NLI with claim ledger, parallel authority-ranked evidence, entity-indexed memory, and on-demand Strategist",
-      "ESL term_explain upgrades: code-switching auto-detection, dedicated terms channel, alias/multi-term merging, common-word blocklist, and one-click \"Got it\" dismissal",
-      "Bilingual Share Page hardening: SQLite persistence, JA/ZH/EN glyph isolation, privacy-safe OG previews, graceful >256KB truncation, pre-upload sanitization preview, and share attribution",
-      "Billing & compliance foundation: annual/one-time/top-up SKUs, chargeback handling, geo-aware pricing preview, MAS 3.1.1 gating, custom glossary Nova-3 keyterm boosting, and zero-bot consent templates"
+      "Fix browser CORS errors on desktop payment catalog & geo pricing preview via local server proxy with graceful cloud fallback",
+      "Eliminate spurious 409 trigger-status console noise when opening Settings outside the native desktop shell",
+      "Add permanent live-binary full-app E2E smoke suite covering Main & Lite windows, all Settings tabs, share privacy preview, and zero-CORS checks"
     ],
     "ja": [
-      "先行インテリジェンス v3：事前判定ゲートとゼロ生成ファクトチェック NLI、主張台帳、権威順の並列根拠検索、エンティティ記憶、オンデマンド戦略分析を導入",
-      "専門用語解説を強化：コードスイッチング自動検出、独立用語チャネル、別名・複合語統合、一般語ブロックリスト、ワンクリック「理解済み」を追加",
-      "バイリンガル議事録共有ページを本番強化：SQLite 永続化、日英中の字形分離、プライバシー保護 OG カード、256KB 超の安全な省略表示、アップロード前プレビューと流入計測",
-      "課金・コンプライアンス基盤を刷新：年額/買い切り/追加パック対応、チャージバック処理、地域別価格プレビュー、MAS 3.1.1 準拠、カスタム用語集による Nova-3 精度向上、ゼロボット同意テンプレート"
+      "デスクトップ課金カタログおよび地域別価格プレビューのブラウザ CORS エラーをローカルサーバープロキシ経由に修正（クラウド段階移行に完全対応）",
+      "非ネイティブブラウザで設定画面を開いた際の不要な 409 コンソールエラーを解消",
+      "実機ライブアプリ向けの常設 E2E スモークテスト（メイン画面・Lite 画面・全設定タブ・共有プライバシープレビュー・CORS ゼロ検証）を追加"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "61b0d407b1a3f2b00fd810f44f3750a39d5dc961",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.53/Citeside-v0.11.53.zip",
-  "dmg": "Citeside-v0.11.53.dmg",
-  "dmg_sha256": "82f836ab0f1ba96d8bb6183b262684cda2813d1442123c6d10d6b708735510a5",
-  "dmg_size": 232144488,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.53/Citeside-v0.11.53.dmg",
-  "notarization_id": "192e47cc-a8f6-47cb-9351-d812d022cd59",
-  "sha256": "4c42ae8768d7b667b39077ecc04e561640e5050ef4eef365a38c8c31f3826263",
-  "size": 18149817
+  "source_sha": "da795a10b98c9eff08d19254f3a6771c7351cdaa",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.54/Citeside-v0.11.54.zip",
+  "dmg": "Citeside-v0.11.54.dmg",
+  "dmg_sha256": "9504a6c6ec1f183cace352532719aaa059709f15cd045f4b3e40cf5a82768bc7",
+  "dmg_size": 232145059,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.54/Citeside-v0.11.54.dmg",
+  "notarization_id": "150df38e-f0dd-487c-a3c6-4b50d407a6e9",
+  "sha256": "6b6c41adc00c681d6d51814613a910b9ce80121905fd72116fa91333bbaaaf9f",
+  "size": 18139398
 }
