@@ -1,36 +1,36 @@
 {
-  "version": "0.11.58",
+  "version": "0.11.59",
   "released": "2026-12-13",
-  "zip": "Citeside-v0.11.58.zip",
-  "notes": "右栏 Summary 单区域一体化（46px 齐平栏头、静默复制/24h分享图标、无框 My Notes 打字浮现 Enhance、直出简报正文）与首页极简化\n主动智能升级：行业先例（Benchmark）卡放宽命题触发并守住 100% 零幻觉底线；接入 Gemini Decisions API 两档降本门控与显式前缀缓存（实测 77.5%–95.7% 缓存命中）\n会前准备支持 Google 日历原生附件、9 大协作文档白名单抓取、周期会滚动继承、7 天 Notion/飞书反查与 MCP 双向写回",
+  "zip": "Citeside-v0.11.59.zip",
+  "notes": "修复开始录音 Connecting 卡顿约 10 秒的问题（消除钥匙串同步阻塞），秒级进入录音计时\n首页与左侧栏全面 Apple 级精修：恢复 Projects 项目分组与悬停呼出 AI 自动归类（✦）及原生行内新建项目（+），支持大批量会议安全分组且不覆盖手动项目\n修复小窗暗色模式计时器对比度、设置页双语开关重叠、暂停声波条溢出、会后简报空白卡死、原生悬浮条居中偏移，并加固主动出卡截断与长会防饿死护栏",
   "notes_i18n": {
     "zh": [
-      "右栏 Summary 单区域一体化（46px 齐平栏头、静默复制/24h分享图标、无框 My Notes 打字浮现 Enhance、直出简报正文）与首页极简化",
-      "主动智能升级：行业先例（Benchmark）卡放宽命题触发并守住 100% 零幻觉底线；接入 Gemini Decisions API 两档降本门控与显式前缀缓存（实测 77.5%–95.7% 缓存命中）",
-      "会前准备支持 Google 日历原生附件、9 大协作文档白名单抓取、周期会滚动继承、7 天 Notion/飞书反查与 MCP 双向写回"
+      "修复开始录音 Connecting 卡顿约 10 秒的问题（消除钥匙串同步阻塞），秒级进入录音计时",
+      "首页与左侧栏全面 Apple 级精修：恢复 Projects 项目分组与悬停呼出 AI 自动归类（✦）及原生行内新建项目（+），支持大批量会议安全分组且不覆盖手动项目",
+      "修复小窗暗色模式计时器对比度、设置页双语开关重叠、暂停声波条溢出、会后简报空白卡死、原生悬浮条居中偏移，并加固主动出卡截断与长会防饿死护栏"
     ],
     "en": [
-      "Unified single-region Summary right column (46px aligned header, quiet Copy/24h Share icons, frameless My Notes with typing-gated Enhance, direct brief body) and streamlined Home & native floating bar",
-      "Proactive intelligence v4: Benchmark cards trigger on concrete product/architecture/business propositions with 100% source-grounded verification, plus calibrated Active/Quiet Decisions API gating and explicit prefix caching",
-      "Collaborative meeting doc sync: native Google Calendar attachments, 9-platform doc whitelist, recurring-series link inheritance, 7-day Notion/Lark discovery, direct Prepare chips + Sync button, and MCP meeting_attach_doc writeback"
+      "Fixed ~10s Connecting stall on recording start by eliminating synchronous Keychain lookup stalls",
+      "Apple Sequoia Home & Sidebar craft polish: restored Projects sidebar group with hover-revealed AI Auto-Organize (✦) and native inline New Project (+), batch-safe and preserving manual projects",
+      "Fixed Lite dark-mode timer contrast, Settings bilingual toggle overlap, paused waveform overflow, post-meeting brief hydration retry, native floating bar centering, and proactive card truncation & Lane B starvation guards"
     ],
     "ja": [
-      "右ペイン Summary の単一領域統合（46px 揃えヘッダー、控えめな Copy/24h Share アイコン、入力時のみ Enhance 表示の枠なし My Notes）とホーム・録音バーの簡素化",
-      "プロアクティブ知能 v4：具体的な論点・トレードオフから先行事例（Benchmark）カードを自動検出しつつ一次出典 100% を厳守、Decisions API の2段階ゲートと明示キャッシュを導入",
-      "会議準備ドキュメント同期：Google カレンダー添付・9種の協働ドキュメント対応・定期会議の自動引き継ぎ・Notion/Lark 7日以内検索・Prepare チップ＋同期ボタン・MCP 書き戻しに対応"
+      "録音開始時の約10秒の Connecting 停止（Keychain 同期ブロック）を解消し、即座に録音カウントを開始",
+      "ホーム・サイドバーを Apple 基準で洗練：Projects グループとホバー表示の AI 自動整理（✦）・インライン新規作成（+）を復元（手動プロジェクトは保護）",
+      "Lite ダークモードのコントラスト、設定トグル重なり、一時停止波形のはみ出し、会議後サマリー再取得、フローティングバー中央揃え、プロアクティブカード品質ガードを修正"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "998b96328c54ffe6ef605629286d247f44142b9d",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.58/Citeside-v0.11.58.zip",
-  "dmg": "Citeside-v0.11.58.dmg",
-  "dmg_sha256": "6219b308b4dd7c93d8bdf2dd23458e46ffd9aa1af86cea2cd998e76a9190cf17",
-  "dmg_size": 286683395,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.58/Citeside-v0.11.58.dmg",
-  "notarization_id": "616c51b3-fdb5-4d9e-939a-50cb88cb600d",
-  "sha256": "d0bc4fc5b4dccff69c415f8817a1b9d5f726b9cc345f22a9770e37919651e6c7",
-  "size": 18162902
+  "source_sha": "08467654832af24808fad55a7380a0e2a2535e7a",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.59/Citeside-v0.11.59.zip",
+  "dmg": "Citeside-v0.11.59.dmg",
+  "dmg_sha256": "3c01b9b3dd4119a6fe25736d4ca97222400cd6433f4ff3ea6d1f69e36d4388b7",
+  "dmg_size": 229269131,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.59/Citeside-v0.11.59.dmg",
+  "notarization_id": "4265c4f4-c0cd-44f8-bb5d-24fa31bd9ff1",
+  "sha256": "94e7e49a6ce8760d10ae4bf884afb48b27a2ab89b74ca5d5261cfe6c4d7f8d0b",
+  "size": 82952276
 }
