@@ -1,36 +1,36 @@
 {
-  "version": "0.11.59",
-  "released": "2026-12-13",
-  "zip": "Citeside-v0.11.59.zip",
-  "notes": "修复开始录音 Connecting 卡顿约 10 秒的问题（消除钥匙串同步阻塞），秒级进入录音计时\n首页与左侧栏全面 Apple 级精修：恢复 Projects 项目分组与悬停呼出 AI 自动归类（✦）及原生行内新建项目（+），支持大批量会议安全分组且不覆盖手动项目\n修复小窗暗色模式计时器对比度、设置页双语开关重叠、暂停声波条溢出、会后简报空白卡死、原生悬浮条居中偏移，并加固主动出卡截断与长会防饿死护栏",
+  "version": "0.11.60",
+  "released": "2026-12-14",
+  "zip": "Citeside-v0.11.60.zip",
+  "notes": "升级事中引擎：周会讨论策略自动唤醒，不再静音漏卡\n事实纠错永不折叠，拦截旧年资料与非权威来源误纠\n全新翡翠绿 5 柱呼吸声波，主窗与极简小窗视觉统一",
   "notes_i18n": {
     "zh": [
-      "修复开始录音 Connecting 卡顿约 10 秒的问题（消除钥匙串同步阻塞），秒级进入录音计时",
-      "首页与左侧栏全面 Apple 级精修：恢复 Projects 项目分组与悬停呼出 AI 自动归类（✦）及原生行内新建项目（+），支持大批量会议安全分组且不覆盖手动项目",
-      "修复小窗暗色模式计时器对比度、设置页双语开关重叠、暂停声波条溢出、会后简报空白卡死、原生悬浮条居中偏移，并加固主动出卡截断与长会防饿死护栏"
+      "升级事中引擎：周会讨论策略自动唤醒，不再静音漏卡",
+      "事实纠错永不折叠，拦截旧年资料与非权威来源误纠",
+      "全新翡翠绿 5 柱呼吸声波，主窗与极简小窗视觉统一"
     ],
     "en": [
-      "Fixed ~10s Connecting stall on recording start by eliminating synchronous Keychain lookup stalls",
-      "Apple Sequoia Home & Sidebar craft polish: restored Projects sidebar group with hover-revealed AI Auto-Organize (✦) and native inline New Project (+), batch-safe and preserving manual projects",
-      "Fixed Lite dark-mode timer contrast, Settings bilingual toggle overlap, paused waveform overflow, post-meeting brief hydration retry, native floating bar centering, and proactive card truncation & Lane B starvation guards"
+      "Upgraded live intelligence engine: weekly syncs auto-promote on strategy debates instead of staying silent",
+      "High-value Fact Check corrections never fold away, with stale-year, low-authority, and memory-hallucination guards",
+      "Redesigned emerald 5-capsule recording waveform unified across Main and Lite windows, plus Home/Sidebar & calendar fixes"
     ],
     "ja": [
-      "録音開始時の約10秒の Connecting 停止（Keychain 同期ブロック）を解消し、即座に録音カウントを開始",
-      "ホーム・サイドバーを Apple 基準で洗練：Projects グループとホバー表示の AI 自動整理（✦）・インライン新規作成（+）を復元（手動プロジェクトは保護）",
-      "Lite ダークモードのコントラスト、設定トグル重なり、一時停止波形のはみ出し、会議後サマリー再取得、フローティングバー中央揃え、プロアクティブカード品質ガードを修正"
+      "会議中エンジンを刷新：定例会議でも戦略議論が始まると自動起動しカード漏れを防止",
+      "重要な事実訂正カードを常時展開で維持し、古い資料・非公式ソース・記憶誤認の誤報を遮断",
+      "エメラルドグリーン5本カプセル波形へ刷新し、メイン・ミニ窓・ホーム日暦とサイドバーを統一改善"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "08467654832af24808fad55a7380a0e2a2535e7a",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.59/Citeside-v0.11.59.zip",
-  "dmg": "Citeside-v0.11.59.dmg",
-  "dmg_sha256": "3c01b9b3dd4119a6fe25736d4ca97222400cd6433f4ff3ea6d1f69e36d4388b7",
-  "dmg_size": 229269131,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.59/Citeside-v0.11.59.dmg",
-  "notarization_id": "4265c4f4-c0cd-44f8-bb5d-24fa31bd9ff1",
-  "sha256": "94e7e49a6ce8760d10ae4bf884afb48b27a2ab89b74ca5d5261cfe6c4d7f8d0b",
-  "size": 82952276
+  "source_sha": "2388748bb63d4e1bcf2e1299f50ae98c20b516ea",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.60/Citeside-v0.11.60.zip",
+  "dmg": "Citeside-v0.11.60.dmg",
+  "dmg_sha256": "46266106f2f9fdc9c6a82f53c535f3bb1d6394a9b151559dd45ec95e17b57c61",
+  "dmg_size": 229363099,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.60/Citeside-v0.11.60.dmg",
+  "notarization_id": "829aeb99-1506-400c-9d64-74c77150a82e",
+  "sha256": "9925d0531e6791a2813ba93be67372ce1224a549f006d920adc42d9b99327245",
+  "size": 82971087
 }
