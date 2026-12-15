@@ -1,37 +1,37 @@
 {
-  "version": "0.11.61",
-  "released": "2026-12-15",
-  "zip": "Citeside-v0.11.61.zip",
-  "notes": "全新 V7 事中主动引擎：统一多通道并行核查与两轴场景解耦（周会默认积极不静音），自带同主题防重复检索与权威信源防线\n升级 Notion 级会议纪要分享链接：自动等待总结完成防空白、内嵌公开安全实时情报卡与可点击来源，并严格隔离私密记忆\n修复会后总结生成中/跳过/失败的右侧栏显示与 11 项深度红队安全及中文检索隐患",
+  "version": "0.11.62",
+  "released": "2026-12-16",
+  "zip": "Citeside-v0.11.62.zip",
+  "notes": "主动出卡提质降噪：防刷屏、解锁行业先例并拦截日期与单位错漏\n全新项目工作区与一体画布：笔记报告同屏直写，弹窗点空白即收起\n加速录音连接与中英切换即时同步，术语卡显标题并修复顶栏拖动",
   "notes_i18n": {
     "zh": [
-      "全新 V7 事中主动引擎：统一多通道并行核查与两轴场景解耦（周会默认积极不静音），自带同主题防重复检索与权威信源防线",
-      "升级 Notion 级会议纪要分享链接：自动等待总结完成防空白、内嵌公开安全实时情报卡与可点击来源，并严格隔离私密记忆",
-      "修复会后总结生成中/跳过/失败的右侧栏显示与 11 项深度红队安全及中文检索隐患"
+      "主动出卡提质降噪：防刷屏、解锁行业先例并拦截日期与单位错漏",
+      "全新项目工作区与一体画布：笔记报告同屏直写，弹窗点空白即收起",
+      "加速录音连接与中英切换即时同步，术语卡显标题并修复顶栏拖动"
     ],
     "en": [
-      "Proactive V7 unified engine: two-axis mode decoupling (all meetings start Active by default), parallel verification, topic search dedupe, and stronger authority/scope guards",
-      "Notion-grade shared meeting briefs: waits cleanly for summary completion, embeds public-safe Live Intelligence cards with clickable links, and strictly excludes private memory",
-      "Hardened post-meeting Summary sidebar states (generating/skipped/failed) plus 11 security, SSRF, CJK search, and privacy pre-release fixes"
+      "Sharper live intelligence cards: prevents repetitive blind-spot spam, unlocks industry benchmarks, and catches date or currency unit slips",
+      "New Project Workspace and unified Notes + Report canvas with instant click-outside dismiss and cleaner icon menus",
+      "Faster recording startup, live mid-meeting language sync, visible term titles on Term Explain cards, and full topbar window dragging"
     ],
     "ja": [
-      "V7 会議中エンジンへ刷新：積極モード常時標準の2軸設計、並列検証、同一トピック重複検索防止と一次出典・適用範囲ガードを強化",
-      "Notion品質の共有議事録リンク：要約完了待機で空白共有を防止し、公開安全なライブ情報カードと出典リンクを同梱（私的記憶は厳格除外）",
-      "会議後の要約生成中・スキップ・失敗時の右パネル表示と11件のセキュリティ・検索・プライバシー品質課題を修正"
+      "ライブ情報カードの精度と静音性を強化：重複盲点の連発を抑制し、業界事例の検索と日付・単位ミス防止を改善",
+      "プロジェクトワークスペースとノート・レポート一体キャンバスを刷新、外側クリックで全ポップオーバーを即時収納",
+      "録音接続の高速化、会議中の言語切替の即時同期、用語カードのタイトル表示とトップバードラッグ移動を修正"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "b3cdf206d48414d9b90d84772fd6e35aff44175d",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.61/Citeside-v0.11.61.zip",
-  "dmg": "Citeside-v0.11.61.dmg",
-  "dmg_sha256": "48e88662194a03c0621fdae05d7c0bfd5d7dae6bb37761db80aaffc0c310a4de",
-  "dmg_size": 189272212,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.61/Citeside-v0.11.61.dmg",
-  "notarization_id": "611bf420-578d-4b94-be96-55598c626713",
-  "sha256": "718185973e83a6bc06ae561aef3a23c3ffce18069636736f38e3dcd7c921ae96",
-  "size": 82989564,
+  "source_sha": "4b88eb046876dbd885c2eb8c9158ac05c406a0bc",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.62/Citeside-v0.11.62.zip",
+  "dmg": "Citeside-v0.11.62.dmg",
+  "dmg_sha256": "5b8d59f172aa9231bd811f06e379d13b6d8fc14e1c88ec3bcb35ff65af8650dc",
+  "dmg_size": 189486480,
+  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.62/Citeside-v0.11.62.dmg",
+  "notarization_id": "484f1f1a-837e-49ba-97e5-f04fd9101110",
+  "sha256": "2260e7982e859de7415aa83dffbea00218a0109e7108aaf76abadd64e3d38f09",
+  "size": 83067595,
   "feed_prefix": "runtime-v2/"
 }
