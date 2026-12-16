@@ -1,33 +1,33 @@
 {
-  "version": "0.11.63",
-  "released": "2026-12-16",
-  "zip": "Citeside-v0.11.63.zip",
-  "notes": "新 Mac 零 Python 依赖直出纪要，安装包大幅瘦身并启用热更新离线 Ed25519 强签名防篡改\n升级 SQLite 元数据索引与文档增量追加日志（保留双版本降级兼容与 .md 文件），同步更快更稳\n外部 AI（MCP）工具表实时同步去重，顶栏显性提示系统异常并修复 4 项交互体验细节",
+  "version": "0.11.64",
+  "released": "2026-12-17",
+  "zip": "Citeside-v0.11.64.zip",
+  "notes": "事中主动引擎架构升级：新增只追加会议状态账本（前缀缓存命中提升）、无依据外推数值盲点按需核查与闲聊连击降噪，16 场实测出卡提升且耗时更低\n修复英文十倍量级错写与模板前缀直出、优化项目工作区 MCP 工具数实时同步及 4 项桌面/极简小窗界面细节（空胶囊、暗色+号、重复徽章、顶栏重复附件）\n加固自动更新与原生组件路径安全校验，完成 1 万月活云端并发防泄漏压测（0 双花 / p99 38ms）并清理 44 项过期单测",
   "notes_i18n": {
     "zh": [
-      "新 Mac 零 Python 依赖直出纪要，安装包大幅瘦身并启用热更新离线 Ed25519 强签名防篡改",
-      "升级 SQLite 元数据索引与文档增量追加日志（保留双版本降级兼容与 .md 文件），同步更快更稳",
-      "外部 AI（MCP）工具表实时同步去重，顶栏显性提示系统异常并修复 4 项交互体验细节"
+      "事中主动引擎架构升级：新增只追加会议状态账本（前缀缓存命中提升）、无依据外推数值盲点按需核查与闲聊连击降噪，16 场实测出卡提升且耗时更低",
+      "修复英文十倍量级错写与模板前缀直出、优化项目工作区 MCP 工具数实时同步及 4 项桌面/极简小窗界面细节（空胶囊、暗色+号、重复徽章、顶栏重复附件）",
+      "加固自动更新与原生组件路径安全校验，完成 1 万月活云端并发防泄漏压测（0 双花 / p99 38ms）并清理 44 项过期单测"
     ],
     "en": [
-      "Zero-Python post-meeting pipeline for clean macOS machines, slimmer app bundle, and offline Ed25519 signed hot updates",
-      "SQLite metadata indexing and incremental Yjs append logs with 2-version downgrade compatibility and preserved .md exports",
-      "Live MCP tool-list sync (11 canonical tools), non-intrusive health alert bar for silent failures, and 4 workspace UX fixes"
+      "Proactive engine architecture upgrade: append-only meetingState ledger for stronger prefix cache reuse, on-demand verification for ungrounded external numeric blind spots, and casual-chat noise suppression",
+      "Fixed English 10x scale slips and prompt template prefix leaks, synced live MCP tool count (11) in Projects Workspace, and polished 4 desktop/Lite UI details (empty ghost pill, dark-mode + contrast, duplicate Term badge, duplicate topbar attach)",
+      "Hardened updater path/symlink containment, verified 10k-MAU account concurrency & rate-limit sweep (0 double-spend, p99 38ms), and pruned 44 retired tests (quarantine 184 -> 139)"
     ],
     "ja": [
-      "Python 不要の会議後サマリー生成、大幅なアプリ軽量化、オフライン Ed25519 署名による安全な自動更新に対応",
-      "SQLite メタデータ索引と Yjs 差分追記ログを導入（旧バージョン互換・.md 出力を維持）",
-      "MCP ツール一覧のリアルタイム同期、異常時のトップバー通知、4 件の操作性不具合を修正"
+      "リアルタイム先読みエンジン刷新：追記専用 meetingState 台帳でキャッシュ効率を改善し、根拠のない数値盲点のオンデマンド検証と雑談時のノイズ抑制を導入",
+      "英語の桁ずれ・テンプレート接頭辞漏れを修正、プロジェクト画面の MCP ツール数（11）をリアルタイム同期し、デスクトップ／ミニ窓の UI 細部 4 件を改善",
+      "アップデータのパス・シンボリックリンク検証を強化、1 万 MAU 想定の並列負荷テスト（二重消費ゼロ・p99 38ms）および旧テスト 44 件の整理を完了"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "fb1c3a4c5e12e4ace11d3b415a08052d7315e3b1",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.63/Citeside-v0.11.63.zip",
-  "sha256": "674277cdc25463c880f332397b7c9f428b3e3b33cef2a4bcd984ad5e7c537047",
-  "size": 18383193,
+  "source_sha": "6d012c557d021a53e4f67759b970e31aef3f0d44",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.64/Citeside-v0.11.64.zip",
+  "sha256": "982316490b0eb091a240c21d8fb4bcae0c23a13877c88cf3328a047b57e54bb2",
+  "size": 18316048,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "xF2qo4cUTuNvIntAYJBzUaYP55Wt/kTwpbh5QjvypWsdHPJArQ6aj+FY4EJiPRiK0eIJ9Cb/fd7f4Fa4YxBGAg=="
+  "ed25519_sig": "W8d4DXZ9xzUltDuQkWiW5cYgNM5HRJg+AQywSv9kpmvipSieWmGhvJHctKwaEyCpRLJg/PQMHaYWlhSrfontAQ=="
 }
