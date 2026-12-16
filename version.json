@@ -1,36 +1,33 @@
 {
-  "version": "0.11.62",
+  "version": "0.11.63",
   "released": "2026-12-16",
-  "zip": "Citeside-v0.11.62.zip",
-  "notes": "主动出卡提质降噪：防刷屏、解锁行业先例并拦截日期与单位错漏\n全新项目工作区与一体画布：笔记报告同屏直写，弹窗点空白即收起\n加速录音连接与中英切换即时同步，术语卡显标题并修复顶栏拖动",
+  "zip": "Citeside-v0.11.63.zip",
+  "notes": "新 Mac 零 Python 依赖直出纪要，安装包大幅瘦身并启用热更新离线 Ed25519 强签名防篡改\n升级 SQLite 元数据索引与文档增量追加日志（保留双版本降级兼容与 .md 文件），同步更快更稳\n外部 AI（MCP）工具表实时同步去重，顶栏显性提示系统异常并修复 4 项交互体验细节",
   "notes_i18n": {
     "zh": [
-      "主动出卡提质降噪：防刷屏、解锁行业先例并拦截日期与单位错漏",
-      "全新项目工作区与一体画布：笔记报告同屏直写，弹窗点空白即收起",
-      "加速录音连接与中英切换即时同步，术语卡显标题并修复顶栏拖动"
+      "新 Mac 零 Python 依赖直出纪要，安装包大幅瘦身并启用热更新离线 Ed25519 强签名防篡改",
+      "升级 SQLite 元数据索引与文档增量追加日志（保留双版本降级兼容与 .md 文件），同步更快更稳",
+      "外部 AI（MCP）工具表实时同步去重，顶栏显性提示系统异常并修复 4 项交互体验细节"
     ],
     "en": [
-      "Sharper live intelligence cards: prevents repetitive blind-spot spam, unlocks industry benchmarks, and catches date or currency unit slips",
-      "New Project Workspace and unified Notes + Report canvas with instant click-outside dismiss and cleaner icon menus",
-      "Faster recording startup, live mid-meeting language sync, visible term titles on Term Explain cards, and full topbar window dragging"
+      "Zero-Python post-meeting pipeline for clean macOS machines, slimmer app bundle, and offline Ed25519 signed hot updates",
+      "SQLite metadata indexing and incremental Yjs append logs with 2-version downgrade compatibility and preserved .md exports",
+      "Live MCP tool-list sync (11 canonical tools), non-intrusive health alert bar for silent failures, and 4 workspace UX fixes"
     ],
     "ja": [
-      "ライブ情報カードの精度と静音性を強化：重複盲点の連発を抑制し、業界事例の検索と日付・単位ミス防止を改善",
-      "プロジェクトワークスペースとノート・レポート一体キャンバスを刷新、外側クリックで全ポップオーバーを即時収納",
-      "録音接続の高速化、会議中の言語切替の即時同期、用語カードのタイトル表示とトップバードラッグ移動を修正"
+      "Python 不要の会議後サマリー生成、大幅なアプリ軽量化、オフライン Ed25519 署名による安全な自動更新に対応",
+      "SQLite メタデータ索引と Yjs 差分追記ログを導入（旧バージョン互換・.md 出力を維持）",
+      "MCP ツール一覧のリアルタイム同期、異常時のトップバー通知、4 件の操作性不具合を修正"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "4b88eb046876dbd885c2eb8c9158ac05c406a0bc",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.62/Citeside-v0.11.62.zip",
-  "dmg": "Citeside-v0.11.62.dmg",
-  "dmg_sha256": "5b8d59f172aa9231bd811f06e379d13b6d8fc14e1c88ec3bcb35ff65af8650dc",
-  "dmg_size": 189486480,
-  "dmg_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.62/Citeside-v0.11.62.dmg",
-  "notarization_id": "484f1f1a-837e-49ba-97e5-f04fd9101110",
-  "sha256": "2260e7982e859de7415aa83dffbea00218a0109e7108aaf76abadd64e3d38f09",
-  "size": 83067595
+  "source_sha": "fb1c3a4c5e12e4ace11d3b415a08052d7315e3b1",
+  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.63/Citeside-v0.11.63.zip",
+  "sha256": "674277cdc25463c880f332397b7c9f428b3e3b33cef2a4bcd984ad5e7c537047",
+  "size": 18383193,
+  "key_id": "citeside-release-2026-ed25519",
+  "ed25519_sig": "xF2qo4cUTuNvIntAYJBzUaYP55Wt/kTwpbh5QjvypWsdHPJArQ6aj+FY4EJiPRiK0eIJ9Cb/fd7f4Fa4YxBGAg=="
 }
