@@ -1,33 +1,32 @@
 {
-  "version": "0.11.64",
+  "version": "0.11.65",
   "released": "2026-12-17",
-  "zip": "Citeside-v0.11.64.zip",
-  "notes": "事中主动引擎架构升级：新增只追加会议状态账本（前缀缓存命中提升）、无依据外推数值盲点按需核查与闲聊连击降噪，16 场实测出卡提升且耗时更低\n修复英文十倍量级错写与模板前缀直出、优化项目工作区 MCP 工具数实时同步及 4 项桌面/极简小窗界面细节（空胶囊、暗色+号、重复徽章、顶栏重复附件）\n加固自动更新与原生组件路径安全校验，完成 1 万月活云端并发防泄漏压测（0 双花 / p99 38ms）并清理 44 项过期单测",
+  "zip": "Citeside-v0.11.65.zip",
+  "notes": "跨会长期记忆全面升级：启用本地 SQLite FTS5 trigram 中英文精准检索与双时态过期决策过滤，自动隔离旧版视频误写入的个人画像，会前项目简报直进静态缓存前缀\n全链路深度降本提速：会后速览/点评/洞察共享字节一致逐字稿前缀并取消重复双跑，事中跳过不可联网验证的内部声明、升级 10 分钟跨行负缓存并加入影子唤醒观测\n打通自学习与可控偏好闭环：新增按卡片类型静音/强化偏好（静音同步省去后台检索），点击反馈自动沉淀，手动改词与自定义术语表直通热词库越用越准",
   "notes_i18n": {
     "zh": [
-      "事中主动引擎架构升级：新增只追加会议状态账本（前缀缓存命中提升）、无依据外推数值盲点按需核查与闲聊连击降噪，16 场实测出卡提升且耗时更低",
-      "修复英文十倍量级错写与模板前缀直出、优化项目工作区 MCP 工具数实时同步及 4 项桌面/极简小窗界面细节（空胶囊、暗色+号、重复徽章、顶栏重复附件）",
-      "加固自动更新与原生组件路径安全校验，完成 1 万月活云端并发防泄漏压测（0 双花 / p99 38ms）并清理 44 项过期单测"
+      "跨会长期记忆全面升级：启用本地 SQLite FTS5 trigram 中英文精准检索与双时态过期决策过滤，自动隔离旧版视频误写入的个人画像，会前项目简报直进静态缓存前缀",
+      "全链路深度降本提速：会后速览/点评/洞察共享字节一致逐字稿前缀并取消重复双跑，事中跳过不可联网验证的内部声明、升级 10 分钟跨行负缓存并加入影子唤醒观测",
+      "打通自学习与可控偏好闭环：新增按卡片类型静音/强化偏好（静音同步省去后台检索），点击反馈自动沉淀，手动改词与自定义术语表直通热词库越用越准"
     ],
     "en": [
-      "Proactive engine architecture upgrade: append-only meetingState ledger for stronger prefix cache reuse, on-demand verification for ungrounded external numeric blind spots, and casual-chat noise suppression",
-      "Fixed English 10x scale slips and prompt template prefix leaks, synced live MCP tool count (11) in Projects Workspace, and polished 4 desktop/Lite UI details (empty ghost pill, dark-mode + contrast, duplicate Term badge, duplicate topbar attach)",
-      "Hardened updater path/symlink containment, verified 10k-MAU account concurrency & rate-limit sweep (0 double-spend, p99 38ms), and pruned 44 retired tests (quarantine 184 -> 139)"
+      "Cross-meeting long-term memory upgrade: native SQLite FTS5 trigram CJK+EN retrieval with bi-temporal superseded-decision filtering, one-time quarantine for legacy auto-inferred profiles, and byte-stable pre-meeting dossier in static cache prefix",
+      "End-to-end cost engineering: byte-identical canonical transcript prefix across all post-meeting steps, single-run deep insights default, Stage-1 checkable:false probe skip, 10-minute row-independent negative cache, and shadow wake-gate telemetry",
+      "Closed self-learning & control loop: explicit per-card-kind mute/boost preferences (pruning muted probes before web search), live feedback posterior persistence, and automatic tech-term + custom-glossary ASR hotword sync"
     ],
     "ja": [
-      "リアルタイム先読みエンジン刷新：追記専用 meetingState 台帳でキャッシュ効率を改善し、根拠のない数値盲点のオンデマンド検証と雑談時のノイズ抑制を導入",
-      "英語の桁ずれ・テンプレート接頭辞漏れを修正、プロジェクト画面の MCP ツール数（11）をリアルタイム同期し、デスクトップ／ミニ窓の UI 細部 4 件を改善",
-      "アップデータのパス・シンボリックリンク検証を強化、1 万 MAU 想定の並列負荷テスト（二重消費ゼロ・p99 38ms）および旧テスト 44 件の整理を完了"
+      "会議横断の長期記憶を刷新：SQLite FTS5 trigram による日中英ハイブリッド検索と失効済み決定の除外、旧版自動推定プロフィールの隔離、静的キャッシュ先頭への会前ブリーフ統合を実装",
+      "全工程のコスト最適化：会後ステップ間で文字起こし接頭辞をバイト一致化してキャッシュ効率を高め、ディープ洞察の重複実行を廃止、検証不能プローブの事前除外と10分負キャッシュを導入",
+      "自己学習と制御ループを完結：カード種別ごとのミュート／強化設定（ミュート時は検索前スキップ）、フィードバック学習の自動反映、専門用語とカスタム辞書からのASRホットワード自動同期を実現"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "6d012c557d021a53e4f67759b970e31aef3f0d44",
-  "download_url": "https://github.com/GitAaronW/citeside-releases/releases/download/v0.11.64/Citeside-v0.11.64.zip",
-  "sha256": "982316490b0eb091a240c21d8fb4bcae0c23a13877c88cf3328a047b57e54bb2",
-  "size": 18316048,
+  "source_sha": "73c2751681bbd8ecb7df42cc929086201c32d6c3",
+  "sha256": "04511400ecaa82f36088923b380c4cd0e6efd26b9599dd2e833b0aace674e37d",
+  "size": 18352887,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "W8d4DXZ9xzUltDuQkWiW5cYgNM5HRJg+AQywSv9kpmvipSieWmGhvJHctKwaEyCpRLJg/PQMHaYWlhSrfontAQ=="
+  "ed25519_sig": "KG2NNhrMJAJBJGCfx+iJMBrHGoKU7Lj41JT8gjEL8GjTgQladiMK5Y58huYyDBqJRyEPb77dlkRFZjLA5nuXDA=="
 }
