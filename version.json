@@ -1,32 +1,32 @@
 {
-  "version": "0.11.66",
-  "released": "2026-12-17",
-  "zip": "Citeside-v0.11.66.zip",
-  "notes": "稳定性与容错全面加固：精准识别上游 402 余额不足错误（不再误报 api:empty）、新增个人密钥受限后可选切回云端 AI 兜底、短会高密度 3–4 分钟不再误跳过、修复重试竞态并缩短陈旧记忆失败清理周期至 24 小时\n云端多厂商容灾与 FinOps 老板看板：新增小米 MiMo 第三层 LLM 兜底、Decision API 双 Key 容灾、ASR v2 多家热切换与供应商日志，并在 Citeside 运营后台上线微美元级成本监控、花费警报阈值、供应商账单直达与投放 ROI 录入\n界面精简与视觉精修：彻底清除会议页底部紫色色带与冲突右下角浮窗（统一收拢至顶栏实底红框告警）、修复首页录音胶囊对比度与笔记滚动条、退场旧版「往期会议」弹窗并将其 3 项高频能力自然迁入单场纪要 ··· 菜单、侧栏最近删除与隐私设置",
+  "version": "0.11.67",
+  "released": "2026-12-21",
+  "zip": "Citeside-v0.11.67.zip",
+  "notes": "悬浮胶囊全生命周期重塑：消除收起态外圈紫框与多余空白、点击 Logo 智能回到原页面/进行中会议不断录、主窗口退后台自动浮出录音胶囊且不抢焦点，并将会议自动检测提示升级为同款全圆角胶囊\n会议时间轴、项目与可续聊对话全面升级：会议区保留完整历史脉络与话题转向并统一齐平卡片排版；新增左侧「对话」与项目内「项目对话」续聊入口，项目页接入带附件与语音的完整聊天框\n全局细节精修：侧边栏项目改用极简 8px 纯色圆点并悬停展示 AI 整理建议，重排「最近删除」卡片与图标，清理隐私页冗余文案并修复知情提示框圆角与溢出",
   "notes_i18n": {
     "zh": [
-      "稳定性与容错全面加固：精准识别上游 402 余额不足错误（不再误报 api:empty）、新增个人密钥受限后可选切回云端 AI 兜底、短会高密度 3–4 分钟不再误跳过、修复重试竞态并缩短陈旧记忆失败清理周期至 24 小时",
-      "云端多厂商容灾与 FinOps 老板看板：新增小米 MiMo 第三层 LLM 兜底、Decision API 双 Key 容灾、ASR v2 多家热切换与供应商日志，并在 Citeside 运营后台上线微美元级成本监控、花费警报阈值、供应商账单直达与投放 ROI 录入",
-      "界面精简与视觉精修：彻底清除会议页底部紫色色带与冲突右下角浮窗（统一收拢至顶栏实底红框告警）、修复首页录音胶囊对比度与笔记滚动条、退场旧版「往期会议」弹窗并将其 3 项高频能力自然迁入单场纪要 ··· 菜单、侧栏最近删除与隐私设置"
+      "悬浮胶囊全生命周期重塑：消除收起态外圈紫框与多余空白、点击 Logo 智能回到原页面/进行中会议不断录、主窗口退后台自动浮出录音胶囊且不抢焦点，并将会议自动检测提示升级为同款全圆角胶囊",
+      "会议时间轴、项目与可续聊对话全面升级：会议区保留完整历史脉络与话题转向并统一齐平卡片排版；新增左侧「对话」与项目内「项目对话」续聊入口，项目页接入带附件与语音的完整聊天框",
+      "全局细节精修：侧边栏项目改用极简 8px 纯色圆点并悬停展示 AI 整理建议，重排「最近删除」卡片与图标，清理隐私页冗余文案并修复知情提示框圆角与溢出"
     ],
     "en": [
-      "Desktop reliability hardening: unwrap Google array-wrapped HTTP 402 quota errors cleanly (never api:empty), opt-in personal-chain to Cloud AI failover, allow dense 3–4 min briefings to summarize automatically, fix /meeting-retry race, and prune stale memory failures after 24h",
-      "Cloud multi-vendor failover & FinOps Control Plane: add 3rd-tier LLM fallback (Xiaomi MiMo), secondary Gemini key retry for Decision API, generalized pre-ready ASR v2 failover with provider logging, plus micro-USD spend tracking, configurable budget alerts, official vendor billing links, and marketing spend ROI inside Operations Cockpit",
-      "UI cleanup & legacy burial: remove purple bottom band in Meeting Workspace and colliding bottom-right alert overlays (unified solid top health banner), fix Home live pill contrast & Notes scrollbar, retire legacy Past Meetings modal, and relocate Re-generate Summary/Export Markdown, Recently Deleted, and Local Data Rights to clean native homes"
+      "Floating Capsule lifecycle overhaul: remove outer purple rim and extra spacing in collapsed pill, return cleanly to the active meeting or Home on Logo click without stopping recording, auto-float a non-activating recording capsule when the main window moves to the background, and upgrade automatic meeting detection notices to the new pill style",
+      "Meeting timeline, lightweight Projects & resumable Chats: keep chronological topic beats, shifts, and live recap flush-aligned with ceramic intelligence cards; add top-level Chats and Project Chats tabs with full shared AI composer (+ attachments & voice dictation)",
+      "Full-app craft polish: crisp 8px project color dots and hover-only AI organize pill in sidebar, redesigned Recently Deleted cards with icons, hidden 0-item transcript cache row, and aligned Privacy consent notice controls"
     ],
     "ja": [
-      "デスクトップ安定性の強化：HTTP 402 クォータ上限エラーの正確な識別（api:empty 誤表示を解消）、個人キー制限時のオプトイン・クラウド切替、3〜4分の高密度会議の自動要約対応、再整理競合の修正および古いメモリ失敗ログの24時間自動整理を実装",
-      "クラウド多社フェイルオーバーと FinOps 経営ダッシュボード：第3層 LLM フォールバック（Xiaomi MiMo）、Decision API デュアルキー再試行、ASR v2 マルチプロバイダー自動切替と利用ログを追加し、運営画面にコスト集計・予算アラート・各社請求ページ直結リンク・広告費登録を搭載",
-      "UI 整理と旧画面の廃止：会議画面下部の紫色帯と右下重複アラートを解消（上部ソリッドバナーへ統合）、ホーム録音ピルのコントラストとメモ欄スクロールバーを修正し、旧「過去の会議」モーダルを廃止して再生成／Markdown 出力・最近削除・ローカルデータ管理を最適な場所へ移設"
+      "フローティングカプセル刷新：収納時の外枠紫線と余白を解消し、ロゴクリックで録音を止めずに元の会議／ホームへ復帰。バックグラウンド移行時の自動カプセル表示と新ピル型の会議検出通知を搭載",
+      "会議タイムライン・プロジェクト・継続チャット強化：時系列の話題推移とリアルタイムカードを左揃えカードで統一。左サイドバーに「チャット」を追加し、プロジェクト画面にも添付・音声対応のフルチャット入力欄を統合",
+      "細部の品質向上：サイドバーのプロジェクト表示を 8px カラー点とホバー時整理ボタンに刷新、「最近削除」のカード再設計、プライバシー設定の不要行非表示と同意文コントロールのはみ出し修正を実施"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "b02fdc6ed335d118c1f3683b905446457fd0d5b9",
-  "sha256": "1499e0a097761d4d655415c99c3eee91a1668ea63029e1473977849a8b8373b3",
-  "size": 18351373,
+  "source_sha": "3ff6a9d8eeab246b0210f9ff8cf73ed116d81fd6",
+  "sha256": "0bb5e9bcc86cf882d5d966d28baa96d2e554027cc372cfadedd35eafe3c5ca51",
+  "size": 18544781,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "vFpnQnYM7ZO1T8Of5vJEPGKtop5O5OsYz9gP+9qtdU3PHYd48UnTGTPHlLHAWh3sWDynVWJZMOSfKckhIYc8AA=="
+  "ed25519_sig": "wMUlzKZBlogiqgznmljOQgkZIUlVZiw/RoxwPbA30adWWZelzSX0yIsdxMJiDV5qSe+OnuuL+4u5XBQp+ngzCg=="
 }
