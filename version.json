@@ -1,32 +1,32 @@
 {
-  "version": "0.11.67",
+  "version": "0.11.68",
   "released": "2026-12-21",
-  "zip": "Citeside-v0.11.67.zip",
-  "notes": "悬浮胶囊全生命周期重塑：消除收起态外圈紫框与多余空白、点击 Logo 智能回到原页面/进行中会议不断录、主窗口退后台自动浮出录音胶囊且不抢焦点，并将会议自动检测提示升级为同款全圆角胶囊\n会议时间轴、项目与可续聊对话全面升级：会议区保留完整历史脉络与话题转向并统一齐平卡片排版；新增左侧「对话」与项目内「项目对话」续聊入口，项目页接入带附件与语音的完整聊天框\n全局细节精修：侧边栏项目改用极简 8px 纯色圆点并悬停展示 AI 整理建议，重排「最近删除」卡片与图标，清理隐私页冗余文案并修复知情提示框圆角与溢出",
+  "zip": "Citeside-v0.11.68.zip",
+  "notes": "修复极简胶囊切回主窗口时误中断进行中会议的问题，为后台胶囊注入原生通信桥并彻底消除收起态紫色外框\n事中主动智能新增 ASR 谐音人名纠错防护（避免因转写同音字误报人名纠错），同时修复双轨音频听视频/播客误写入长期记忆的通道识别缺陷\n将长期档案 Markdown 编辑、导入导出、自动纠错与安全清空记忆统一收拢至主页「记忆」，换上真实 WorkBuddy 图标并精简海外版界面中的国内应用文案",
   "notes_i18n": {
     "zh": [
-      "悬浮胶囊全生命周期重塑：消除收起态外圈紫框与多余空白、点击 Logo 智能回到原页面/进行中会议不断录、主窗口退后台自动浮出录音胶囊且不抢焦点，并将会议自动检测提示升级为同款全圆角胶囊",
-      "会议时间轴、项目与可续聊对话全面升级：会议区保留完整历史脉络与话题转向并统一齐平卡片排版；新增左侧「对话」与项目内「项目对话」续聊入口，项目页接入带附件与语音的完整聊天框",
-      "全局细节精修：侧边栏项目改用极简 8px 纯色圆点并悬停展示 AI 整理建议，重排「最近删除」卡片与图标，清理隐私页冗余文案并修复知情提示框圆角与溢出"
+      "修复极简胶囊切回主窗口时误中断进行中会议的问题，为后台胶囊注入原生通信桥并彻底消除收起态紫色外框",
+      "事中主动智能新增 ASR 谐音人名纠错防护（避免因转写同音字误报人名纠错），同时修复双轨音频听视频/播客误写入长期记忆的通道识别缺陷",
+      "将长期档案 Markdown 编辑、导入导出、自动纠错与安全清空记忆统一收拢至主页「记忆」，换上真实 WorkBuddy 图标并精简海外版界面中的国内应用文案"
     ],
     "en": [
-      "Floating Capsule lifecycle overhaul: remove outer purple rim and extra spacing in collapsed pill, return cleanly to the active meeting or Home on Logo click without stopping recording, auto-float a non-activating recording capsule when the main window moves to the background, and upgrade automatic meeting detection notices to the new pill style",
-      "Meeting timeline, lightweight Projects & resumable Chats: keep chronological topic beats, shifts, and live recap flush-aligned with ceramic intelligence cards; add top-level Chats and Project Chats tabs with full shared AI composer (+ attachments & voice dictation)",
-      "Full-app craft polish: crisp 8px project color dots and hover-only AI organize pill in sidebar, redesigned Recently Deleted cards with icons, hidden 0-item transcript cache row, and aligned Privacy consent notice controls"
+      "Fix active meeting interruption when returning from the floating capsule to the main window, inject the native bridge into the background capsule, and remove the collapsed purple rim",
+      "Add an ASR phonetic person-name guard to prevent homophone false-positive corrections during live meetings, and fix dual-track channel detection so passive video/podcast playback no longer pollutes memory",
+      "Unify Markdown profile editing, .md import/export, auto-correction, and safe memory reset under Home -> Memory, replace the placeholder WorkBuddy badge with its real emblem, and remove China-only apps from English/Japanese UI"
     ],
     "ja": [
-      "フローティングカプセル刷新：収納時の外枠紫線と余白を解消し、ロゴクリックで録音を止めずに元の会議／ホームへ復帰。バックグラウンド移行時の自動カプセル表示と新ピル型の会議検出通知を搭載",
-      "会議タイムライン・プロジェクト・継続チャット強化：時系列の話題推移とリアルタイムカードを左揃えカードで統一。左サイドバーに「チャット」を追加し、プロジェクト画面にも添付・音声対応のフルチャット入力欄を統合",
-      "細部の品質向上：サイドバーのプロジェクト表示を 8px カラー点とホバー時整理ボタンに刷新、「最近削除」のカード再設計、プライバシー設定の不要行非表示と同意文コントロールのはみ出し修正を実施"
+      "フローティングカプセルからメイン画面へ戻る際に進行中の会議が停止する不具合を修正し、バックグラウンドカプセルへネイティブブリッジを注入、収納時の紫枠も解消しました",
+      "音声認識の同音人名誤変換による誤訂正を防ぐガードを追加し、デュアルトラック動画・ポッドキャスト視聴時の受動チャネル判定を修正して記憶汚染を防ぎました",
+      "長期プロフィール Markdown 編集・.md 入出力・自動修正・安全な記憶リセットをホーム「記憶」に統合し、WorkBuddy アイコンを正規デザインに更新、英語・日本語 UI から中国限定アプリ表記を整理しました"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "3ff6a9d8eeab246b0210f9ff8cf73ed116d81fd6",
-  "sha256": "0bb5e9bcc86cf882d5d966d28baa96d2e554027cc372cfadedd35eafe3c5ca51",
-  "size": 18544781,
+  "source_sha": "57433fd347f8de486ea9cc1fe02310983a0504ab",
+  "sha256": "7da2722495f00be4746cb94bb57e236b76a897ece1ebb2a813e622bea0904af9",
+  "size": 18472200,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "wMUlzKZBlogiqgznmljOQgkZIUlVZiw/RoxwPbA30adWWZelzSX0yIsdxMJiDV5qSe+OnuuL+4u5XBQp+ngzCg=="
+  "ed25519_sig": "SY17UMYObJwgAJ8CYZIuawTS6PFwpv958jBmX2MceZUI+NQaeCVSzb3upsLcV8dX3CYfY27nW4UGSXYHtr0xAQ=="
 }
