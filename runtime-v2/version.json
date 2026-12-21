@@ -1,32 +1,32 @@
 {
-  "version": "0.11.69",
+  "version": "0.11.70",
   "released": "2026-12-21",
-  "zip": "Citeside-v0.11.69.zip",
-  "notes": "项目工作台与 AI 交办全链路打磨：自动隔离历史视频与播客噪音，补齐待办优先级与锁定保护，消除重复回写卡片与按钮重影，修复项目「对话」页打开异常并优化窄屏会议栏排版\n全端多语言细节统一：补全日语首页、日期星期、侧边栏、设置项与项目工作台本地化，修复切换语言提示串语，并在海外版交办弹窗中隐藏非海外渠道选项\n日常交互与深色模式精修：侧栏搜索新增一键清空与切页自动重置，「记忆」子页保持侧栏高亮，切换「自动纠错」改用标准开关，优化深色模式复选框对比度与长项目名省略显示",
+  "zip": "Citeside-v0.11.70.zip",
+  "notes": "根治多语言串语与日语事中卡片简体字泄漏：清理日语输出锁中的简体字示例并新增确定性日语卡片字形防线，确保日语实况情报卡与来源标题全部输出原生自然日语\n事中纠错判定加固：修复同编号概念纠偏（如 HTTP 429 含义纠错）被误降级为静默卡片的问题，同时保持所有既有单位与口径防线零退化\n全新安装与空态体验精修：修复英文「记忆 → 关于你」默认显示中文「我」与点击黑框、补全日语空首页文案并防止顶部通知条遮挡标题与开始按钮，统一 60 秒演示文案并消除新机首次启动的控制台报错",
   "notes_i18n": {
     "zh": [
-      "项目工作台与 AI 交办全链路打磨：自动隔离历史视频与播客噪音，补齐待办优先级与锁定保护，消除重复回写卡片与按钮重影，修复项目「对话」页打开异常并优化窄屏会议栏排版",
-      "全端多语言细节统一：补全日语首页、日期星期、侧边栏、设置项与项目工作台本地化，修复切换语言提示串语，并在海外版交办弹窗中隐藏非海外渠道选项",
-      "日常交互与深色模式精修：侧栏搜索新增一键清空与切页自动重置，「记忆」子页保持侧栏高亮，切换「自动纠错」改用标准开关，优化深色模式复选框对比度与长项目名省略显示"
+      "根治多语言串语与日语事中卡片简体字泄漏：清理日语输出锁中的简体字示例并新增确定性日语卡片字形防线，确保日语实况情报卡与来源标题全部输出原生自然日语",
+      "事中纠错判定加固：修复同编号概念纠偏（如 HTTP 429 含义纠错）被误降级为静默卡片的问题，同时保持所有既有单位与口径防线零退化",
+      "全新安装与空态体验精修：修复英文「记忆 → 关于你」默认显示中文「我」与点击黑框、补全日语空首页文案并防止顶部通知条遮挡标题与开始按钮，统一 60 秒演示文案并消除新机首次启动的控制台报错"
     ],
     "en": [
-      "Project workspace & AI handoff polish: isolate historical passive video/podcast noise from task queues, preserve locked fields and relative due dates, remove duplicate write-back cards and review badges, fix the Project Chats tab, and refine narrow meeting layouts",
-      "Complete English & Japanese localization: localize Japanese Home headers, weekday dates, sidebar navigation, Settings reminders, and Project actions, fix the language-switch toast, and keep overseas follow-up modals free of China-only channels",
-      "Everyday UX & dark-mode craft: add a sidebar search clear button with auto-reset on view switch, keep Memory highlighted inside Files, switch Memory auto-correct to a standard toggle, sharpen dark-mode task checkboxes, and fix sidebar project name ellipsis"
+      "Root-cause fix for cross-language leaks in live Japanese cards: removed Simplified Chinese prompt priming and added a deterministic Japanese script hygiene gate so Japanese live cards and translated source titles stay native Japanese",
+      "Sharper real-time factual corrections: fixed same-number categorical corrections (such as HTTP 429 meaning corrections) being downgraded to quiet cards while keeping all existing unit and scope guardrails intact",
+      "Clean-slate onboarding & empty-state polish: removed the stray Chinese fallback name and click focus box on Memory -> About you, localized remaining Japanese empty-home copy, prevented top notice banners from covering the Home title/CTA, aligned 60s demo labels, and eliminated fresh-boot console errors when no local Codex CLI is installed"
     ],
     "ja": [
-      "プロジェクト画面と AI 引き継ぎを全面改善：過去の動画・ポッドキャスト由来のノイズを自動除外し、ロック項目の保護と相対期限に対応。重複カードやレビュー表示を整理し、チャットタブの不具合と狭い画面でのレイアウトを修正しました",
-      "日本語ローカライズを徹底統一：ホーム画面、曜日表示、サイドバー、設定リマインダー、プロジェクト操作を日本語化し、言語切替トーストの文字混在を解消しました",
-      "操作性とダークモードの細部を改善：サイドバー検索にクリアボタンと切替時リセットを追加し、記憶サブ画面のハイライト維持、自動修正トグルスイッチ化、ダークモードのチェックボックス視認性、長いプロジェクト名の省略表示を整えました"
+      "日本語ライブカードの簡体字混入を根本修正：日本語出力ロック内の簡体字例を除去し、決定論的な日本語カード表記ガードを追加して、カード本文と出典タイトル訳を自然な日本語に統一しました",
+      "リアルタイム事実訂正の判定精度を改善：同一番号の意味誤り（HTTP 429 の意味訂正など）が静かなカードへ誤降格される不具合を修正しつつ、既存の単位・適用範囲ガードを維持しました",
+      "初回起動と空状態UIを精修：英語・日本語の「記憶」画面での不要な初期名とフォーカス枠を解消し、日本語ホーム空状態の未翻訳文言を補完、上部通知バーの重なり防止・60秒デモ表記統一・初回起動時のコンソールエラー解消を行いました"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "7ac607ebadec27a0c783127bbb322eeaddee3e59",
-  "sha256": "2778cf710b0123b8ea7632a460a42d4cc23c548f011718b387a99d12fa0d067d",
-  "size": 18550331,
+  "source_sha": "3749091c922e52d1b224bd241936501e69de513f",
+  "sha256": "31d9f22ae6c7171e25b22b91c48b1d44f5d3999b166d5a5e6df05b2b45a29d51",
+  "size": 18472542,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "klyC1Zi9wIP4xm3dKqBcj8OvqPV0PvihhcLdqc5dOYpTuCfLXMcxKai4wqGLO9fMm9A8KPrxt/zrMaKre64cDw=="
+  "ed25519_sig": "SlihfEu3q7ZDL3HbaqwvPmB67EyKp/WhohWiujcWomZ/8Q6h0uRjJUuf2vT7m6PXCTgCl93+yHFr9qlW0U63AA=="
 }
