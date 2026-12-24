@@ -1,32 +1,32 @@
 {
-  "version": "0.11.70",
-  "released": "2026-12-21",
-  "zip": "Citeside-v0.11.70.zip",
-  "notes": "根治多语言串语与日语事中卡片简体字泄漏：清理日语输出锁中的简体字示例并新增确定性日语卡片字形防线，确保日语实况情报卡与来源标题全部输出原生自然日语\n事中纠错判定加固：修复同编号概念纠偏（如 HTTP 429 含义纠错）被误降级为静默卡片的问题，同时保持所有既有单位与口径防线零退化\n全新安装与空态体验精修：修复英文「记忆 → 关于你」默认显示中文「我」与点击黑框、补全日语空首页文案并防止顶部通知条遮挡标题与开始按钮，统一 60 秒演示文案并消除新机首次启动的控制台报错",
+  "version": "0.11.71",
+  "released": "2026-12-24",
+  "zip": "Citeside-v0.11.71.zip",
+  "notes": "事中情报卡瑞士极简 v2 可视化升级：纠偏旧值划线对比与 3px 比例条、盲区与跨会记忆 2 节点轨道、外部案例 2 步因果链，一键展开依据详情，全面适配 360px 悬浮胶囊与主工作区深浅色模式\n修复多指标研报会议「同话题吞卡」缺陷：为 merge_by_topic、mergeInto 与语义安全网新增独立已核实事实卡保护，防止不同指标的事实核查互相覆盖，同时补齐 structuredDelta 与 visual 持久化\n安全与可靠性加固：修复共享快照白名单、外部链接渲染与 MCP 跨端口撤销校验，并纳入同场重录自撞车拦截与重复脚注清理",
   "notes_i18n": {
     "zh": [
-      "根治多语言串语与日语事中卡片简体字泄漏：清理日语输出锁中的简体字示例并新增确定性日语卡片字形防线，确保日语实况情报卡与来源标题全部输出原生自然日语",
-      "事中纠错判定加固：修复同编号概念纠偏（如 HTTP 429 含义纠错）被误降级为静默卡片的问题，同时保持所有既有单位与口径防线零退化",
-      "全新安装与空态体验精修：修复英文「记忆 → 关于你」默认显示中文「我」与点击黑框、补全日语空首页文案并防止顶部通知条遮挡标题与开始按钮，统一 60 秒演示文案并消除新机首次启动的控制台报错"
+      "事中情报卡瑞士极简 v2 可视化升级：纠偏旧值划线对比与 3px 比例条、盲区与跨会记忆 2 节点轨道、外部案例 2 步因果链，一键展开依据详情，全面适配 360px 悬浮胶囊与主工作区深浅色模式",
+      "修复多指标研报会议「同话题吞卡」缺陷：为 merge_by_topic、mergeInto 与语义安全网新增独立已核实事实卡保护，防止不同指标的事实核查互相覆盖，同时补齐 structuredDelta 与 visual 持久化",
+      "安全与可靠性加固：修复共享快照白名单、外部链接渲染与 MCP 跨端口撤销校验，并纳入同场重录自撞车拦截与重复脚注清理"
     ],
     "en": [
-      "Root-cause fix for cross-language leaks in live Japanese cards: removed Simplified Chinese prompt priming and added a deterministic Japanese script hygiene gate so Japanese live cards and translated source titles stay native Japanese",
-      "Sharper real-time factual corrections: fixed same-number categorical corrections (such as HTTP 429 meaning corrections) being downgraded to quiet cards while keeping all existing unit and scope guardrails intact",
-      "Clean-slate onboarding & empty-state polish: removed the stray Chinese fallback name and click focus box on Memory -> About you, localized remaining Japanese empty-home copy, prevented top notice banners from covering the Home title/CTA, aligned 60s demo labels, and eliminated fresh-boot console errors when no local Codex CLI is installed"
+      "Swiss-minimalist v2 live intelligence cards: glanceable strikethrough corrections with 3px proportional sparkbars, 2-node vertical rails for blind spots and past memory conflicts, 2-step causal chains for external precedents, and collapsible basis details across both the 360px Lite capsule and Main Workspace in light and dark mode",
+      "Prevented multi-metric verified fact cards from overwriting one another: guarded merge_by_topic, mergeInto, and embedding merge against swallowing distinct URL-verified fact checks in deep-dive briefings, and persisted structuredDelta/visual end-to-end",
+      "Security and reliability polish: hardened share-snapshot allowlists, executive brief external links, MCP cross-port grant revocation checks, same-meeting self-echo suppression, and duplicate footer cleanup"
     ],
     "ja": [
-      "日本語ライブカードの簡体字混入を根本修正：日本語出力ロック内の簡体字例を除去し、決定論的な日本語カード表記ガードを追加して、カード本文と出典タイトル訳を自然な日本語に統一しました",
-      "リアルタイム事実訂正の判定精度を改善：同一番号の意味誤り（HTTP 429 の意味訂正など）が静かなカードへ誤降格される不具合を修正しつつ、既存の単位・適用範囲ガードを維持しました",
-      "初回起動と空状態UIを精修：英語・日本語の「記憶」画面での不要な初期名とフォーカス枠を解消し、日本語ホーム空状態の未翻訳文言を補完、上部通知バーの重なり防止・60秒デモ表記統一・初回起動時のコンソールエラー解消を行いました"
+      "リアルタイム情報カードをスイス・ミニマル v2 へ刷新：訂正値の打ち消し対比と 3px スパークバー、盲点と過去記憶の 2 ノード縦レール、先行事例の 2 段階因果チェーンを 360px カプセルとメイン画面の両方で美しく表示",
+      "複数指標の検証済みカード上書き不具合を修正：別指標の事実確認カードが同一トピック統合や埋め込み統合で上書きされないよう保護し、structuredDelta と visual の永続化を補完しました",
+      "セキュリティと安定性を強化：共有スナップショット許可リスト、外部リンク描画、MCP 権限失効検証、同一会議エコー抑止、重複フッター除去を改善しました"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "3749091c922e52d1b224bd241936501e69de513f",
-  "sha256": "31d9f22ae6c7171e25b22b91c48b1d44f5d3999b166d5a5e6df05b2b45a29d51",
-  "size": 18472542,
+  "source_sha": "58263c573b54fd800562cb6dff7d18ec03480624",
+  "sha256": "afab62fa1e333bbee988e6a3b66cb03331f49cebd387d83f396278d34089dbc8",
+  "size": 18615375,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "SlihfEu3q7ZDL3HbaqwvPmB67EyKp/WhohWiujcWomZ/8Q6h0uRjJUuf2vT7m6PXCTgCl93+yHFr9qlW0U63AA=="
+  "ed25519_sig": "AmKjFWjZXX7AozB3ClmXu+6PBNqDuPZHKH9jbYc5lYAuLWvSaeScvBcdYXobzsjErCE1e0bgGYbxh9bOzVPSDQ=="
 }
