@@ -1,32 +1,32 @@
 {
-  "version": "0.11.71",
+  "version": "0.12.0",
   "released": "2026-12-24",
-  "zip": "Citeside-v0.11.71.zip",
-  "notes": "事中情报卡瑞士极简 v2 可视化升级：纠偏旧值划线对比与 3px 比例条、盲区与跨会记忆 2 节点轨道、外部案例 2 步因果链，一键展开依据详情，全面适配 360px 悬浮胶囊与主工作区深浅色模式\n修复多指标研报会议「同话题吞卡」缺陷：为 merge_by_topic、mergeInto 与语义安全网新增独立已核实事实卡保护，防止不同指标的事实核查互相覆盖，同时补齐 structuredDelta 与 visual 持久化\n安全与可靠性加固：修复共享快照白名单、外部链接渲染与 MCP 跨端口撤销校验，并纳入同场重录自撞车拦截与重复脚注清理",
+  "zip": "Citeside-v0.12.0.zip",
+  "notes": "主工作区与极简小窗视觉升级：按 Apple 设计规范重构三栏密度与留白，高优事实纠偏永不折叠至「更早核实」，操作图标悬停即现，收起胶囊升级为紧凑竖向停靠栏并遵守减弱动态效果\n事中情报与纪要准确性加固：拦截跨年相对年份误判与旧月份统计误纠，消除同值核实的重复箭头，结构化呈现「正在发生」与历史议题脉络\n原生应用体验与稳定性全面打磨：补齐 Mac 端导出保存面板、飞书/Slack 外部浏览器授权与返回自动刷新、后台胶囊分轨静音与 6 秒防误触撤销，并加固配置自愈、最近删除与研究报告时间显示",
   "notes_i18n": {
     "zh": [
-      "事中情报卡瑞士极简 v2 可视化升级：纠偏旧值划线对比与 3px 比例条、盲区与跨会记忆 2 节点轨道、外部案例 2 步因果链，一键展开依据详情，全面适配 360px 悬浮胶囊与主工作区深浅色模式",
-      "修复多指标研报会议「同话题吞卡」缺陷：为 merge_by_topic、mergeInto 与语义安全网新增独立已核实事实卡保护，防止不同指标的事实核查互相覆盖，同时补齐 structuredDelta 与 visual 持久化",
-      "安全与可靠性加固：修复共享快照白名单、外部链接渲染与 MCP 跨端口撤销校验，并纳入同场重录自撞车拦截与重复脚注清理"
+      "主工作区与极简小窗视觉升级：按 Apple 设计规范重构三栏密度与留白，高优事实纠偏永不折叠至「更早核实」，操作图标悬停即现，收起胶囊升级为紧凑竖向停靠栏并遵守减弱动态效果",
+      "事中情报与纪要准确性加固：拦截跨年相对年份误判与旧月份统计误纠，消除同值核实的重复箭头，结构化呈现「正在发生」与历史议题脉络",
+      "原生应用体验与稳定性全面打磨：补齐 Mac 端导出保存面板、飞书/Slack 外部浏览器授权与返回自动刷新、后台胶囊分轨静音与 6 秒防误触撤销，并加固配置自愈、最近删除与研究报告时间显示"
     ],
     "en": [
-      "Swiss-minimalist v2 live intelligence cards: glanceable strikethrough corrections with 3px proportional sparkbars, 2-node vertical rails for blind spots and past memory conflicts, 2-step causal chains for external precedents, and collapsible basis details across both the 360px Lite capsule and Main Workspace in light and dark mode",
-      "Prevented multi-metric verified fact cards from overwriting one another: guarded merge_by_topic, mergeInto, and embedding merge against swallowing distinct URL-verified fact checks in deep-dive briefings, and persisted structuredDelta/visual end-to-end",
-      "Security and reliability polish: hardened share-snapshot allowlists, executive brief external links, MCP cross-port grant revocation checks, same-meeting self-echo suppression, and duplicate footer cleanup"
+      "Refined Workspace and Lite capsule layout: tightened Apple-standard spacing and card density, kept high-priority fact corrections permanently unfolded above Earlier Verified, made card actions appear cleanly on hover, and redesigned the idle dock as a compact vertical pill with full Reduce Motion support",
+      "Sharper live fact-checking and structured timeline: eliminated relative-year false alarms and stale monthly comparison mismatches, removed redundant arrows on identical verified numbers, and structured Happening Now alongside scannable past discussion beats",
+      "Desktop reliability and workflow polish: enabled native macOS save dialogs for all Markdown and archive exports, opened Feishu, Slack, Notion, and share authorization links cleanly in your default browser with automatic status refresh, restored per-track mute and 6-second Undo Stop in the background capsule, and hardened local settings recovery, Trash sync, and Reports date display"
     ],
     "ja": [
-      "リアルタイム情報カードをスイス・ミニマル v2 へ刷新：訂正値の打ち消し対比と 3px スパークバー、盲点と過去記憶の 2 ノード縦レール、先行事例の 2 段階因果チェーンを 360px カプセルとメイン画面の両方で美しく表示",
-      "複数指標の検証済みカード上書き不具合を修正：別指標の事実確認カードが同一トピック統合や埋め込み統合で上書きされないよう保護し、structuredDelta と visual の永続化を補完しました",
-      "セキュリティと安定性を強化：共有スナップショット許可リスト、外部リンク描画、MCP 権限失効検証、同一会議エコー抑止、重複フッター除去を改善しました"
+      "メイン画面とミニカプセルのレイアウト刷新：Apple デザイン基準に沿って余白とカード密度を最適化し、重要な事実訂正を常に展開表示、ホバー操作アイコンとコンパクトな縦型待機バー（視差効果を減らす設定対応）を導入",
+      "リアルタイム検証の精度向上と構造化タイムライン：相対年の誤判定や古い月次統計との誤比較を抑止し、同一数値の重複矢印を解消、「進行中」と過去の議題履歴を一目で把握できる構成に改善",
+      "Mac アプリの安定性と連携体験を強化：すべてのエクスポートでネイティブ保存ダイアログに対応、外部ブラウザでの OAuth 認証と復帰時の自動状態更新、バックグラウンドカプセルの個別ミュートと 6 秒の終了取り消し、設定ファイルの自動修復とゴミ箱同期を改善"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "58263c573b54fd800562cb6dff7d18ec03480624",
-  "sha256": "afab62fa1e333bbee988e6a3b66cb03331f49cebd387d83f396278d34089dbc8",
-  "size": 18615375,
+  "source_sha": "8ca36e101a3ac3171e31e6bd784d6357610e51a8",
+  "sha256": "4fb1a646564648b23be2a511e8f301f67ddc80994dbfdb539776b16901c247b3",
+  "size": 18569249,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "AmKjFWjZXX7AozB3ClmXu+6PBNqDuPZHKH9jbYc5lYAuLWvSaeScvBcdYXobzsjErCE1e0bgGYbxh9bOzVPSDQ=="
+  "ed25519_sig": "Z8n+XrH6PXwZq3NPX+PkjbWH3CGuYTgaNNXQ5tcDItfVPdWd7Hffede7wLXD8YGpMX51661gw9fOUKtFHU+NBw=="
 }
