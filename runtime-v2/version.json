@@ -1,32 +1,35 @@
 {
-  "version": "0.12.1",
-  "released": "2026-12-24",
-  "zip": "Citeside-v0.12.1.zip",
-  "notes": "修复高优情报误折叠至「更早核实」：主工作区仅折叠低优「已核实」确认卡，所有事实纠偏、口径反驳与关键盲区保持常驻展开\n修复卡片原地升级丢展示位：补全外部引文原地升级时继承原有展示名额，不再因升级被误判超额而踢入折叠区\n悬浮小窗防打扰与主工作区阅读解耦：后台胶囊维持克制防打扰节流，主工作区完整呈现高密度研报与长会议的全部有效洞察",
+  "version": "0.12.2",
+  "released": "2026-12-25",
+  "zip": "Citeside-v0.12.2.zip",
+  "notes": "主工作区与小窗卡片底栏改为单行不换行，操作图标悬停才显现\n关键盲区拆分为「只说了」与加粗「忽略了」，一眼看清重点\n极简小窗不再闪烁回弹，新卡自动跟底且与主工作区折叠一致\n修复会后「情报卡」空壳与「逐字稿」白屏，支持时间戳跳转",
   "notes_i18n": {
     "zh": [
-      "修复高优情报误折叠至「更早核实」：主工作区仅折叠低优「已核实」确认卡，所有事实纠偏、口径反驳与关键盲区保持常驻展开",
-      "修复卡片原地升级丢展示位：补全外部引文原地升级时继承原有展示名额，不再因升级被误判超额而踢入折叠区",
-      "悬浮小窗防打扰与主工作区阅读解耦：后台胶囊维持克制防打扰节流，主工作区完整呈现高密度研报与长会议的全部有效洞察"
+      "主工作区与小窗卡片底栏改为单行不换行，操作图标悬停才显现",
+      "关键盲区拆分为「只说了」与加粗「忽略了」，一眼看清重点",
+      "极简小窗不再闪烁回弹，新卡自动跟底且与主工作区折叠一致",
+      "修复会后「情报卡」空壳与「逐字稿」白屏，支持时间戳跳转"
     ],
     "en": [
-      "Fixed high-value cards folding into Earlier Verified: Main Workspace now folds only low-priority Verified confirmations, keeping all fact corrections, key caveats, and blind spots unfolded",
-      "Preserved display slots across in-place card upgrades: enriching a live card with verified web excerpts now inherits its existing display slot instead of self-demoting into the quiet drawer",
-      "Decoupled capsule popup throttling from Workspace reading: floating capsule alerts stay restrained during calls while Main Workspace shows every substantive insight in high-density briefings"
+      "Single-row non-wrapping card footers with hover-reveal action icons across Workspace and Lite",
+      "Blind-spot cards now highlight Said vs bold Missed so the key gap reads in one glance",
+      "Lite capsule stops flashing or jumping scroll position, auto-follows new cards, and matches Workspace folding",
+      "Post-meeting Insights now shows full cards with sources and Transcript no longer goes blank when the left sidebar is closed"
     ],
     "ja": [
-      "重要な情報カードが「確認済みの補足」に折りたたまれる不具合を修正：メイン画面では確認済みカードのみを折りたたみ、事実訂正・重要な補足・盲点カードを常時展開表示",
-      "カードのその場更新時の表示枠継承を修正：外部引用の補完更新時に既存の表示枠を引き継ぎ、誤って折りたたみ領域へ移動しないよう改善",
-      "ミニカプセルの通知抑制とメイン画面の閲覧を分離：通話中のポップアップ通知は控えめに保ちつつ、メイン画面では高密度な会議のすべての重要インサイトを表示"
+      "メイン画面とミニカプセルのカード下部を1行固定にし、操作アイコンはホバー時のみ表示",
+      "重要な盲点カードを「発言」と太字の「見落とし」の2段表示にし、一目で要点を把握可能に",
+      "ミニカプセルのちらつきとスクロール戻りを解消し、新着自動追従と折りたたみ挙動をメイン画面に統一",
+      "会議後の「情報カード」空表示と「文字起こし」空白を修正し、時刻ジャンプに対応"
     ]
   },
   "min_macos": 13,
   "stable_zip": "Citeside.zip",
   "channel": "stable",
   "recording_acceptance": "passed",
-  "source_sha": "253d984d3b218851dcde8d215bece7c367c359ae",
-  "sha256": "3059c5edce45f66a8fc26c630173631332fdd7e66c5a63b584d95b28f5d3a765",
-  "size": 18569184,
+  "source_sha": "b0254526803c3ac7e28514b73af256e7a7e83e97",
+  "sha256": "c4d718574a7955f8937a44826870b300e000e7d16a988bf33fa3e25078b379cd",
+  "size": 18660221,
   "key_id": "citeside-release-2026-ed25519",
-  "ed25519_sig": "3gs5mqaeBRlIoeaucqdP7XojwHhcEdg3L+2X+UN+moS3bPiPLtwInX3BApamuEfZ1STER3nETdNeoclzHtv5Cg=="
+  "ed25519_sig": "oN16uk3Um1axe+Rx/iWLKyc5RDA6zVllUKODG0RjReK/NiRTo3EJFcEiHymcUF2+CZ8dbbsi1QqEF8O3bRd2Ag=="
 }
